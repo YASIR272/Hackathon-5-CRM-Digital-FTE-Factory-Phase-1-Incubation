@@ -1,0 +1,19 @@
+{
+  "id": "cust-repeat-001",
+  "name": "Sarah Mitchell",
+  "email": "sarah.mitchell@example.com",
+  "phone": null,
+  "preferred_channel": "email",
+  "language": "en",
+  "vip": false,
+  "tags": ["sync-issue", "returning-customer"],
+  "first_contact": "2026-03-25T09:15:30Z",
+  "last_contact": "2026-03-26T14:32:00Z",
+  "total_interactions": 2,
+  "open_tickets": ["TICKET-20260326-143200-M9P2"],
+  "sentiment_trend": [-0.5, -1.0],
+  "notes": [
+    "First contacted about file sync issue on 2026-03-25",
+    "Follow-up on 2026-03-26 - initial fix did not resolve the issue"
+  ]
+}

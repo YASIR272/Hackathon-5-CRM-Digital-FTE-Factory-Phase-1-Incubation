@@ -1,0 +1,97 @@
+{
+  "customer_id": "cust-acl05-01",
+  "created_at": "2026-04-01T02:25:40.097038+00:00",
+  "last_updated": "2026-04-02T01:53:33.223527+00:00",
+  "interaction_count": 3,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-04-01T02:25:40.097069+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022540-EW1C",
+      "inbound_message": "asdf",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our General Support team will be in touch with you shortly.\n\nReference: TICKET-20260401-022540-EW1C\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:26:17.069283+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022617-2ULT",
+      "inbound_message": "asdf",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our General Support team will be in touch with you shortly.\n\nReference: TICKET-20260401-022617-2ULT\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:33.223527+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015333-II8G",
+      "inbound_message": "asdf",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our General Support team will be in touch with you shortly.\n\nReference: TICKET-20260402-015333-II8G\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "general_inquiry"
+    ],
+    "open_issues": [],
+    "resolved_issues": [],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-04-01T02:25:40.097069+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:17.069283+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:33.223527+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      }
+    ],
+    "overall_sentiment": 0.0,
+    "key_entities": {},
+    "summary_text": "Customer has had 3 interaction(s) via email. Overall sentiment is neutral (engagement: medium)."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "email"
+    ],
+    "tone_preference": "professional",
+    "engagement_level": "medium",
+    "common_concerns": [
+      "general_inquiry"
+    ],
+    "communication_style": "neutral",
+    "channels_used": {
+      "email": 3
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "TICKET-20260330-222252-JTIW",
+  "customer_id": "cust-018",
+  "channel": "web_form",
+  "priority": "P4",
+  "category": "feedback/positive",
+  "status": "open",
+  "message": {
+    "channel": "web_form",
+    "customer_id": "cust-018",
+    "subject": "Great product — keep up the good work!",
+    "body": "I just wanted to say that CloudSync has been an absolute game-changer for our small business. The file sharing features are excellent and the mobile app works perfectly. Your support team has always been helpful and responsive. Thank you for building such a great product!",
+    "timestamp": "2026-03-27T12:00:00Z"
+  },
+  "analysis": {
+    "intent": "praise",
+    "sentiment": 2.0,
+    "sentiment_label": "very_positive",
+    "urgency": "low",
+    "confidence": 0.86,
+    "entities": [
+      "cloudsync",
+      "file sharing",
+      "mobile app",
+      "business"
+    ],
+    "language": "en",
+    "channel_flags": {
+      "has_subject": true,
+      "has_metadata": false
+    },
+    "message_keywords": [
+      "wanted",
+      "say",
+      "cloudsync",
+      "absolute",
+      "game",
+      "changer",
+      "small",
+      "business",
+      "file",
+      "sharing"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-03-30T22:22:52.399712+00:00",
+  "updated_at": "2026-03-30T22:22:52.399712+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-03-30T22:22:52.400158+00:00",
+      "actor": "ai",
+      "details": "Auto-created from web_form message"
+    }
+  ]
+}

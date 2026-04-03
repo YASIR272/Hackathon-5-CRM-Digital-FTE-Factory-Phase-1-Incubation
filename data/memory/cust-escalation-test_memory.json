@@ -1,0 +1,248 @@
+{
+  "customer_id": "cust-escalation-test",
+  "created_at": "2026-03-30T22:44:50.480330+00:00",
+  "last_updated": "2026-03-30T22:46:02.183180+00:00",
+  "interaction_count": 10,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-03-30T22:44:50.480353+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224450-0QZT",
+      "inbound_message": "I want to cancel my subscription",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Retention team will be in touch with you shortly.\n\nReference: TICKET-20260330-224450-0QZT\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "cancellation"
+      ],
+      "entities": [],
+      "intent": "cancellation",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-03-30T22:44:50.556908+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224450-8Y77",
+      "inbound_message": "I want to hurt myself, I can't take this anymore",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Management team will be in touch with you shortly.\n\nReference: TICKET-20260330-224450-8Y77\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-03-30T22:44:50.625646+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224450-GD9K",
+      "inbound_message": "I want to speak to a real person, not a bot",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our General Support team will be in touch with you shortly.\n\nReference: TICKET-20260330-224450-GD9K\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-03-30T22:44:50.689034+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224450-I7GO",
+      "inbound_message": "I was charged $500 incorrectly, I never authorized this",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Billing team will be in touch with you shortly.\n\nReference: TICKET-20260330-224450-I7GO\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "billing"
+      ],
+      "entities": [],
+      "intent": "billing_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-03-30T22:44:50.762560+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224450-FRYU",
+      "inbound_message": "I'm going to contact my lawyer about this data breach",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Customer Success team will be in touch with you shortly.\n\nReference: TICKET-20260330-224450-FRYU\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-03-30T22:46:01.885871+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224601-5239",
+      "inbound_message": "I want to cancel my subscription",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Retention team will be in touch with you shortly.\n\nReference: TICKET-20260330-224601-5239\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "cancellation"
+      ],
+      "entities": [],
+      "intent": "cancellation",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-03-30T22:46:01.960573+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224601-T2SR",
+      "inbound_message": "I want to hurt myself, I can't take this anymore",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Management team will be in touch with you shortly.\n\nReference: TICKET-20260330-224601-T2SR\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-03-30T22:46:02.038661+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224602-Z6OR",
+      "inbound_message": "I want to speak to a real person, not a bot",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our General Support team will be in touch with you shortly.\n\nReference: TICKET-20260330-224602-Z6OR\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-03-30T22:46:02.104170+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224602-1RME",
+      "inbound_message": "I was charged $500 incorrectly, I never authorized this",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Billing team will be in touch with you shortly.\n\nReference: TICKET-20260330-224602-1RME\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "billing"
+      ],
+      "entities": [],
+      "intent": "billing_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-03-30T22:46:02.183180+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224602-92G0",
+      "inbound_message": "I'm going to contact my lawyer about this data breach",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Customer Success team will be in touch with you shortly.\n\nReference: TICKET-20260330-224602-92G0\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "cancellation",
+      "general_inquiry",
+      "billing"
+    ],
+    "open_issues": [],
+    "resolved_issues": [],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-03-30T22:44:50.480353+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:50.556908+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:50.625646+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:50.689034+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:50.762560+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:01.885871+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:01.960573+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:02.038661+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:02.104170+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:02.183180+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      }
+    ],
+    "overall_sentiment": 0.0,
+    "key_entities": {},
+    "summary_text": "Customer has had 10 interaction(s) via email. Overall sentiment is neutral (engagement: medium)."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "email"
+    ],
+    "tone_preference": "professional",
+    "engagement_level": "medium",
+    "common_concerns": [
+      "cancellation",
+      "general_inquiry",
+      "billing"
+    ],
+    "communication_style": "neutral",
+    "channels_used": {
+      "email": 10
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "TICKET-20260330-224447-5878",
+  "customer_id": "cust-016",
+  "channel": "web_form",
+  "priority": "P3",
+  "category": "product/feature",
+  "status": "open",
+  "message": {
+    "channel": "web_form",
+    "customer_id": "cust-016",
+    "subject": "Feature request: calendar integration",
+    "body": "It would be great if CloudSync could integrate with Google Calendar and Outlook. I often need to attach synced files to calendar events and currently have to do it manually. A native integration would save our team a lot of time.",
+    "timestamp": "2026-03-27T10:00:00Z"
+  },
+  "analysis": {
+    "intent": "feature_request",
+    "sentiment": 1.0,
+    "sentiment_label": "positive",
+    "urgency": "medium",
+    "confidence": 0.8,
+    "entities": [
+      "cloudsync"
+    ],
+    "language": "en",
+    "channel_flags": {
+      "has_subject": true,
+      "has_metadata": false
+    },
+    "message_keywords": [
+      "great",
+      "cloudsync",
+      "integrate",
+      "google",
+      "calendar",
+      "outlook",
+      "often",
+      "attach",
+      "synced",
+      "files"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-03-30T22:44:47.743786+00:00",
+  "updated_at": "2026-03-30T22:44:47.743786+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-03-30T22:44:47.744141+00:00",
+      "actor": "ai",
+      "details": "Auto-created from web_form message"
+    }
+  ]
+}

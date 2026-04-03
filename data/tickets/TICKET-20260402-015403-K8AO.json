@@ -1,0 +1,52 @@
+{
+  "id": "TICKET-20260402-015403-K8AO",
+  "customer_id": "cust-cross-channel-test",
+  "channel": "email",
+  "priority": "P3",
+  "category": "support/how-to",
+  "status": "open",
+  "message": {
+    "customer_id": "cust-cross-channel-test",
+    "channel": "email",
+    "body": "Hi, I'm having trouble with file syncing. My files on the desktop aren't syncing to the cloud. Can you help me resolve this?"
+  },
+  "analysis": {
+    "intent": "question",
+    "sentiment": 0.0,
+    "sentiment_label": "neutral",
+    "urgency": "medium",
+    "confidence": 0.66,
+    "entities": [
+      "file sync"
+    ],
+    "language": "en",
+    "channel_flags": {
+      "has_thread": false,
+      "has_attachments": false,
+      "has_subject": false
+    },
+    "message_keywords": [
+      "having",
+      "trouble",
+      "file",
+      "syncing",
+      "files",
+      "desktop",
+      "aren",
+      "cloud",
+      "resolve"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-04-02T01:54:03.827595+00:00",
+  "updated_at": "2026-04-02T01:54:03.827595+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-04-02T01:54:03.828026+00:00",
+      "actor": "ai",
+      "details": "Auto-created from email message"
+    }
+  ]
+}

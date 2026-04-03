@@ -1,0 +1,39 @@
+{
+  "id": "TICKET-20260328-023547-2UWJ",
+  "customer_id": "cust-002",
+  "channel": "whatsapp",
+  "priority": "P2",
+  "category": "retention/cancellation",
+  "status": "open",
+  "message": {
+    "customer_id": "cust-002",
+    "channel": "whatsapp",
+    "body": "I want to cancel my subscription immediately",
+    "timestamp": "2026-03-27T11:00:00Z"
+  },
+  "analysis": {
+    "intent": "cancellation",
+    "sentiment": 0.0,
+    "sentiment_label": "neutral",
+    "urgency": "high",
+    "confidence": 0.38,
+    "entities": [],
+    "language": "en",
+    "channel_flags": {
+      "is_short_message": true,
+      "message_length": 44
+    }
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-03-28T02:35:47.753110+00:00",
+  "updated_at": "2026-03-28T02:35:47.753110+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-03-28T02:35:47.753573+00:00",
+      "actor": "ai",
+      "details": "Auto-created from whatsapp message"
+    }
+  ]
+}

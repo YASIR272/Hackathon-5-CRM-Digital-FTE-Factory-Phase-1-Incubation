@@ -1,0 +1,50 @@
+{
+  "id": "TICKET-20260401-022540-A1K0",
+  "customer_id": "cust-acl05-05",
+  "channel": "whatsapp",
+  "priority": "P3",
+  "category": "support/bug",
+  "status": "open",
+  "message": {
+    "customer_id": "cust-acl05-05",
+    "channel": "whatsapp",
+    "body": "Files aren't syncing between my desktop and mobile. I've restarted the app and checked my internet but the problem persists across all my devices."
+  },
+  "analysis": {
+    "intent": "bug_report",
+    "sentiment": -1.0,
+    "sentiment_label": "negative",
+    "urgency": "medium",
+    "confidence": 0.59,
+    "entities": [],
+    "language": "en",
+    "channel_flags": {
+      "is_short_message": false,
+      "message_length": 146
+    },
+    "message_keywords": [
+      "files",
+      "aren",
+      "syncing",
+      "desktop",
+      "mobile",
+      "ve",
+      "restarted",
+      "app",
+      "checked",
+      "internet"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-04-01T02:25:40.286263+00:00",
+  "updated_at": "2026-04-01T02:25:40.286263+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-04-01T02:25:40.286575+00:00",
+      "actor": "ai",
+      "details": "Auto-created from whatsapp message"
+    }
+  ]
+}

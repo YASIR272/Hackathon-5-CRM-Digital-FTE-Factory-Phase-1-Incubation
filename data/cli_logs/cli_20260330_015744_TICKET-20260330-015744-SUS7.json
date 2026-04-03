@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "response_text": "Hi James Chen! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260330-015744-SUS7",
+  "ticket_id": "TICKET-20260330-015744-SUS7",
+  "channel": "whatsapp",
+  "customer_id": "cust-repeat-002",
+  "escalation_decision": true,
+  "escalation_reason": "low_confidence",
+  "routing_team": "general_support",
+  "response_type": "escalation_acknowledgment",
+  "outcome": "escalated",
+  "stages": {
+    "analyze_message": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "create_ticket": {
+      "status": "success",
+      "duration_ms": 1
+    },
+    "get_history": {
+      "status": "success",
+      "duration_ms": 22
+    },
+    "search_kb": {
+      "status": "success",
+      "duration_ms": 5
+    },
+    "decide_escalation": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "generate_response": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "update_memory": {
+      "status": "success",
+      "duration_ms": 1
+    },
+    "log_interaction": {
+      "status": "success",
+      "duration_ms": 30
+    }
+  },
+  "total_duration_ms": 79,
+  "memory_updated": true,
+  "log_id": "LOG-20260330-015744-54b",
+  "pipeline_version": "incubation-1.0",
+  "errors": [],
+  "timestamp": "2026-03-30T01:57:44.425641+00:00"
+}

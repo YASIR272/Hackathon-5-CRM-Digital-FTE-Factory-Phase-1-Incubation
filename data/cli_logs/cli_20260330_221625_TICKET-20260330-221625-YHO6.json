@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "response_text": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for your question.\n\nHere's what I found that should help:\n\n1. Step 5: Create a New Password: Click the reset link in the email. You will be taken to a page\n2. Go back to the login page.\n3. Click \"Forgot Password\" again.\n4. Enter your email address to receive a fresh reset link.\n5. Use the new link within 24 hours.\n6. **Incorrect password**: Make sure Caps Lock is off and try again.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260330-221625-YHO6\n\nBest regards,\nCloudSync Support",
+  "ticket_id": "TICKET-20260330-221625-YHO6",
+  "channel": "email",
+  "customer_id": "test-001",
+  "escalation_decision": false,
+  "escalation_reason": "ai_can_handle",
+  "routing_team": null,
+  "response_type": "full_resolution",
+  "outcome": "ai_resolved",
+  "stages": {
+    "analyze_message": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "create_ticket": {
+      "status": "success",
+      "duration_ms": 1
+    },
+    "get_history": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "search_kb": {
+      "status": "success",
+      "duration_ms": 4
+    },
+    "decide_escalation": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "generate_response": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "update_memory": {
+      "status": "success",
+      "duration_ms": 1
+    },
+    "log_interaction": {
+      "status": "success",
+      "duration_ms": 41
+    }
+  },
+  "total_duration_ms": 49,
+  "memory_updated": true,
+  "log_id": "LOG-20260330-221625-2tw",
+  "pipeline_version": "incubation-1.0",
+  "errors": [],
+  "timestamp": "2026-03-30T22:16:25.725774+00:00"
+}

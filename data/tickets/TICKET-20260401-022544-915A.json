@@ -1,0 +1,56 @@
+{
+  "id": "TICKET-20260401-022544-915A",
+  "customer_id": "cust-005",
+  "channel": "email",
+  "priority": "P3",
+  "category": "billing/inquiry",
+  "status": "open",
+  "message": {
+    "channel": "email",
+    "customer_id": "cust-005",
+    "subject": "Pricing for enterprise plan",
+    "body": "Hi,\n\nOur company is looking to upgrade to the CloudSync Enterprise plan. We have about 200 employees and need to understand the pricing structure, volume discounts, and what features are included at that tier.\n\nCould you send us a detailed pricing breakdown?\n\nRegards,\nMichael Roberts\nIT Director, Globex Corp",
+    "timestamp": "2026-03-27T14:00:00Z"
+  },
+  "analysis": {
+    "intent": "billing_inquiry",
+    "sentiment": 0.0,
+    "sentiment_label": "neutral",
+    "urgency": "medium",
+    "confidence": 0.61,
+    "entities": [
+      "cloudsync",
+      "enterprise"
+    ],
+    "language": "en",
+    "channel_flags": {
+      "has_thread": false,
+      "has_attachments": false,
+      "has_subject": true
+    },
+    "message_keywords": [
+      "company",
+      "looking",
+      "upgrade",
+      "cloudsync",
+      "enterprise",
+      "plan",
+      "employees",
+      "understand",
+      "pricing",
+      "structure"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-04-01T02:25:44.051690+00:00",
+  "updated_at": "2026-04-01T02:25:44.051690+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-04-01T02:25:44.052125+00:00",
+      "actor": "ai",
+      "details": "Auto-created from email message"
+    }
+  ]
+}

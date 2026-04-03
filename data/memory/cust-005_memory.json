@@ -1,0 +1,345 @@
+{
+  "customer_id": "cust-005",
+  "created_at": "2026-03-30T20:38:43.646625+00:00",
+  "last_updated": "2026-04-02T01:56:22.207873+00:00",
+  "interaction_count": 19,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-04-01T02:25:41.036760+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022541-VCKR",
+      "inbound_message": "Hi,\n\nOur company is looking to upgrade to the CloudSync Enterprise plan. We have about 200 employees and need to understand the pricing structure, volume discounts, and what features are included at that tier.\n\nCould you send us a detailed pricing breakdown?\n\nRegards,\nMichael Roberts\nIT Director, Globex Corp",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out about your billing.\n\nHere's what I found that should help:\n\n1. What is the refund policy?: CloudSync's refund policy depends on your plan and billing period:\n2. What is my billing cycle?: CloudSync billing cycles depend on your chosen billing period:\n3. Go to **Settings** > **Billing** > **Subscription**.\n4. Click **\"Change Plan\"**.\n5. Select your new plan (Free, Personal, Team, Business).\n6. Confirm the change.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022541-VCKR\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync",
+        "enterprise"
+      ],
+      "entities": [
+        "cloudsync",
+        "enterprise"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:25:44.078842+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022544-915A",
+      "inbound_message": "Hi,\n\nOur company is looking to upgrade to the CloudSync Enterprise plan. We have about 200 employees and need to understand the pricing structure, volume discounts, and what features are included at that tier.\n\nCould you send us a detailed pricing breakdown?\n\nRegards,\nMichael Roberts\nIT Director, Globex Corp",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out about your billing.\n\nHere's what I found that should help:\n\n1. What is the refund policy?: CloudSync's refund policy depends on your plan and billing period:\n2. What is my billing cycle?: CloudSync billing cycles depend on your chosen billing period:\n3. Go to **Settings** > **Billing** > **Subscription**.\n4. Click **\"Change Plan\"**.\n5. Select your new plan (Free, Personal, Team, Business).\n6. Confirm the change.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022544-915A\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync",
+        "enterprise"
+      ],
+      "entities": [
+        "cloudsync",
+        "enterprise"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:26:13.542409+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022613-AL2O",
+      "inbound_message": "Hi,\n\nOur company is looking to upgrade to the CloudSync Enterprise plan. We have about 200 employees and need to understand the pricing structure, volume discounts, and what features are included at that tier.\n\nCould you send us a detailed pricing breakdown?\n\nRegards,\nMichael Roberts\nIT Director, Globex Corp",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out about your billing.\n\nHere's what I found that should help:\n\n1. What is the refund policy?: CloudSync's refund policy depends on your plan and billing period:\n2. What is my billing cycle?: CloudSync billing cycles depend on your chosen billing period:\n3. Go to **Settings** > **Billing** > **Subscription**.\n4. Click **\"Change Plan\"**.\n5. Select your new plan (Free, Personal, Team, Business).\n6. Confirm the change.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022613-AL2O\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync",
+        "enterprise"
+      ],
+      "entities": [
+        "cloudsync",
+        "enterprise"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:26:18.473509+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022618-GK3W",
+      "inbound_message": "Hi,\n\nOur company is looking to upgrade to the CloudSync Enterprise plan. We have about 200 employees and need to understand the pricing structure, volume discounts, and what features are included at that tier.\n\nCould you send us a detailed pricing breakdown?\n\nRegards,\nMichael Roberts\nIT Director, Globex Corp",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out about your billing.\n\nHere's what I found that should help:\n\n1. What is the refund policy?: CloudSync's refund policy depends on your plan and billing period:\n2. What is my billing cycle?: CloudSync billing cycles depend on your chosen billing period:\n3. Go to **Settings** > **Billing** > **Subscription**.\n4. Click **\"Change Plan\"**.\n5. Select your new plan (Free, Personal, Team, Business).\n6. Confirm the change.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022618-GK3W\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync",
+        "enterprise"
+      ],
+      "entities": [
+        "cloudsync",
+        "enterprise"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:26:21.584504+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022621-J8PF",
+      "inbound_message": "Hi,\n\nOur company is looking to upgrade to the CloudSync Enterprise plan. We have about 200 employees and need to understand the pricing structure, volume discounts, and what features are included at that tier.\n\nCould you send us a detailed pricing breakdown?\n\nRegards,\nMichael Roberts\nIT Director, Globex Corp",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out about your billing.\n\nHere's what I found that should help:\n\n1. What is the refund policy?: CloudSync's refund policy depends on your plan and billing period:\n2. What is my billing cycle?: CloudSync billing cycles depend on your chosen billing period:\n3. Go to **Settings** > **Billing** > **Subscription**.\n4. Click **\"Change Plan\"**.\n5. Select your new plan (Free, Personal, Team, Business).\n6. Confirm the change.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022621-J8PF\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync",
+        "enterprise"
+      ],
+      "entities": [
+        "cloudsync",
+        "enterprise"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:53:23.039194+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015323-KL8I",
+      "inbound_message": "Hi,\n\nOur company is looking to upgrade to the CloudSync Enterprise plan. We have about 200 employees and need to understand the pricing structure, volume discounts, and what features are included at that tier.\n\nCould you send us a detailed pricing breakdown?\n\nRegards,\nMichael Roberts\nIT Director, Globex Corp",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out about your billing.\n\nHere's what I found that should help:\n\n1. What is the refund policy?: CloudSync's refund policy depends on your plan and billing period:\n2. What is my billing cycle?: CloudSync billing cycles depend on your chosen billing period:\n3. Go to **Settings** > **Billing** > **Subscription**.\n4. Click **\"Change Plan\"**.\n5. Select your new plan (Free, Personal, Team, Business).\n6. Confirm the change.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260402-015323-KL8I\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync",
+        "enterprise"
+      ],
+      "entities": [
+        "cloudsync",
+        "enterprise"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:53:34.116224+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015334-LA0M",
+      "inbound_message": "Hi,\n\nOur company is looking to upgrade to the CloudSync Enterprise plan. We have about 200 employees and need to understand the pricing structure, volume discounts, and what features are included at that tier.\n\nCould you send us a detailed pricing breakdown?\n\nRegards,\nMichael Roberts\nIT Director, Globex Corp",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out about your billing.\n\nHere's what I found that should help:\n\n1. What is the refund policy?: CloudSync's refund policy depends on your plan and billing period:\n2. What is my billing cycle?: CloudSync billing cycles depend on your chosen billing period:\n3. Go to **Settings** > **Billing** > **Subscription**.\n4. Click **\"Change Plan\"**.\n5. Select your new plan (Free, Personal, Team, Business).\n6. Confirm the change.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260402-015334-LA0M\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync",
+        "enterprise"
+      ],
+      "entities": [
+        "cloudsync",
+        "enterprise"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:53:36.327300+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015336-8HOM",
+      "inbound_message": "Hi,\n\nOur company is looking to upgrade to the CloudSync Enterprise plan. We have about 200 employees and need to understand the pricing structure, volume discounts, and what features are included at that tier.\n\nCould you send us a detailed pricing breakdown?\n\nRegards,\nMichael Roberts\nIT Director, Globex Corp",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out about your billing.\n\nHere's what I found that should help:\n\n1. What is the refund policy?: CloudSync's refund policy depends on your plan and billing period:\n2. What is my billing cycle?: CloudSync billing cycles depend on your chosen billing period:\n3. Go to **Settings** > **Billing** > **Subscription**.\n4. Click **\"Change Plan\"**.\n5. Select your new plan (Free, Personal, Team, Business).\n6. Confirm the change.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260402-015336-8HOM\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync",
+        "enterprise"
+      ],
+      "entities": [
+        "cloudsync",
+        "enterprise"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:53:57.738614+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015357-Z2C3",
+      "inbound_message": "Hi,\n\nOur company is looking to upgrade to the CloudSync Enterprise plan. We have about 200 employees and need to understand the pricing structure, volume discounts, and what features are included at that tier.\n\nCould you send us a detailed pricing breakdown?\n\nRegards,\nMichael Roberts\nIT Director, Globex Corp",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out about your billing.\n\nHere's what I found that should help:\n\n1. What is the refund policy?: CloudSync's refund policy depends on your plan and billing period:\n2. What is my billing cycle?: CloudSync billing cycles depend on your chosen billing period:\n3. Go to **Settings** > **Billing** > **Subscription**.\n4. Click **\"Change Plan\"**.\n5. Select your new plan (Free, Personal, Team, Business).\n6. Confirm the change.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260402-015357-Z2C3\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync",
+        "enterprise"
+      ],
+      "entities": [
+        "cloudsync",
+        "enterprise"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:56:22.207873+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015622-7LR2",
+      "inbound_message": "asdf",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015622-7LR2",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "billing",
+      "cloudsync",
+      "enterprise",
+      "general_inquiry"
+    ],
+    "open_issues": [],
+    "resolved_issues": [],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-03-30T20:38:43.646646+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T20:48:12.242132+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T20:49:09.249271+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:46.170479+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:48.707456+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:45:57.300517+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:45:59.998101+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T00:59:16.435513+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:36.290411+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:41.036760+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:44.078842+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:13.542409+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:18.473509+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:21.584504+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:23.039194+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:34.116224+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:36.327300+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:57.738614+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:56:22.207873+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      }
+    ],
+    "overall_sentiment": 0.0,
+    "key_entities": {
+      "cloudsync": 18,
+      "enterprise": 18
+    },
+    "summary_text": "Customer has had 19 interaction(s) via email. Overall sentiment is neutral (engagement: medium)."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "email",
+      "whatsapp"
+    ],
+    "tone_preference": "professional",
+    "engagement_level": "medium",
+    "common_concerns": [
+      "billing",
+      "cloudsync",
+      "enterprise",
+      "general_inquiry"
+    ],
+    "communication_style": "neutral",
+    "channels_used": {
+      "email": 18,
+      "whatsapp": 1
+    }
+  }
+}

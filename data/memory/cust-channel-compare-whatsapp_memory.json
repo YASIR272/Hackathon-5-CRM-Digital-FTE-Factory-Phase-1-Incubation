@@ -1,0 +1,258 @@
+{
+  "customer_id": "cust-channel-compare-whatsapp",
+  "created_at": "2026-03-30T22:35:18.937884+00:00",
+  "last_updated": "2026-04-02T01:54:03.737116+00:00",
+  "interaction_count": 12,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-03-30T22:35:19.313531+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260330-223519-LPD3",
+      "inbound_message": "I have a question about my invoice. How can I download previous months' invoices from my account?",
+      "outbound_response": "Hi Customer! 👋\n\nLog in to your CloudSync account. → Go to **Settings** > **Billing**. → Click **\"Invoice History\"**. → You will see a list of all past invoices with dates and\n\nLet me know if you need anything else!\n#TICKET-20260330-223519-LPD3",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-03-30T22:36:00.654302+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260330-223600-80NJ",
+      "inbound_message": "How do I reset my password? I tried the forgot password link but never received the email. Can you help?",
+      "outbound_response": "Hi Customer! 👋\n\nGo back to the login page. → Click \"Forgot Password\" again. → Enter your email address to receive a fresh reset link. → Use the new link within 24 hours.\n\nLet me know if you need anything else!\n#TICKET-20260330-223600-80NJ",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "account_access"
+      ],
+      "entities": [],
+      "intent": "account_issue",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-03-30T22:36:00.885972+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260330-223600-S6LC",
+      "inbound_message": "Files aren't syncing between my desktop and mobile. I've tried restarting the app but it still doesn't work.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260330-223600-S6LC",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-03-30T22:36:01.089993+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260330-223601-BUWA",
+      "inbound_message": "I have a question about my invoice. How can I download previous months' invoices from my account?",
+      "outbound_response": "Hi Customer! 👋\n\nLog in to your CloudSync account. → Go to **Settings** > **Billing**. → Click **\"Invoice History\"**. → You will see a list of all past invoices with dates and\n\nLet me know if you need anything else!\n#TICKET-20260330-223601-BUWA",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T01:44:43.466787+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-014443-JHEE",
+      "inbound_message": "How do I reset my password? I tried the forgot password link but never received the email. Can you help?",
+      "outbound_response": "Hi Customer! 👋\n\nGo back to the login page. → Click \"Forgot Password\" again. → Enter your email address to receive a fresh reset link. → Use the new link within 24 hours.\n\nLet me know if you need anything else!\n#TICKET-20260401-014443-JHEE",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "account_access"
+      ],
+      "entities": [],
+      "intent": "account_issue",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T01:44:43.644427+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-014443-ISIX",
+      "inbound_message": "Files aren't syncing between my desktop and mobile. I've tried restarting the app but it still doesn't work.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-014443-ISIX",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T01:44:43.808119+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-014443-UEBT",
+      "inbound_message": "I have a question about my invoice. How can I download previous months' invoices from my account?",
+      "outbound_response": "Hi Customer! 👋\n\nLog in to your CloudSync account. → Go to **Settings** > **Billing**. → Click **\"Invoice History\"**. → You will see a list of all past invoices with dates and\n\nLet me know if you need anything else!\n#TICKET-20260401-014443-UEBT",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:54:03.366115+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015403-IMBW",
+      "inbound_message": "How do I reset my password? I tried the forgot password link but never received the email. Can you help?",
+      "outbound_response": "Hi Customer! 👋\n\nGo back to the login page. → Click \"Forgot Password\" again. → Enter your email address to receive a fresh reset link. → Use the new link within 24 hours.\n\nLet me know if you need anything else!\n#TICKET-20260402-015403-IMBW",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "account_access"
+      ],
+      "entities": [],
+      "intent": "account_issue",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:54:03.562343+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015403-0S1J",
+      "inbound_message": "Files aren't syncing between my desktop and mobile. I've tried restarting the app but it still doesn't work.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015403-0S1J",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:54:03.737116+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015403-R6KA",
+      "inbound_message": "I have a question about my invoice. How can I download previous months' invoices from my account?",
+      "outbound_response": "Hi Customer! 👋\n\nLog in to your CloudSync account. → Go to **Settings** > **Billing**. → Click **\"Invoice History\"**. → You will see a list of all past invoices with dates and\n\nLet me know if you need anything else!\n#TICKET-20260402-015403-R6KA",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "full_resolution",
+      "resolved": true
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "account_access",
+      "bug_report",
+      "general_question"
+    ],
+    "open_issues": [],
+    "resolved_issues": [],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-03-30T22:35:18.937921+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:35:19.119247+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:35:19.313531+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:36:00.654302+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:36:00.885972+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:36:01.089993+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T01:44:43.466787+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T01:44:43.644427+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T01:44:43.808119+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:54:03.366115+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:54:03.562343+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:54:03.737116+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      }
+    ],
+    "overall_sentiment": 0.0,
+    "key_entities": {},
+    "summary_text": "Customer has had 12 interaction(s) via whatsapp. Overall sentiment is neutral (engagement: medium)."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "whatsapp"
+    ],
+    "tone_preference": "casual",
+    "engagement_level": "medium",
+    "common_concerns": [
+      "account_access",
+      "bug_report",
+      "general_question"
+    ],
+    "communication_style": "neutral",
+    "channels_used": {
+      "whatsapp": 12
+    }
+  }
+}

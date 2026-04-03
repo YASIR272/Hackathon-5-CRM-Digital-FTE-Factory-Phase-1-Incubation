@@ -1,0 +1,47 @@
+{
+  "id": "TICKET-20260330-222943-DU34",
+  "customer_id": "cust-013",
+  "channel": "whatsapp",
+  "priority": "P4",
+  "category": "support/how-to",
+  "status": "open",
+  "message": {
+    "channel": "whatsapp",
+    "customer_id": "cust-013",
+    "body": "I don't want to talk to a bot. Can I please speak to a real person?",
+    "timestamp": "2026-03-27T12:00:00Z"
+  },
+  "analysis": {
+    "intent": "question",
+    "sentiment": 0.0,
+    "sentiment_label": "neutral",
+    "urgency": "low",
+    "confidence": 0.62,
+    "entities": [],
+    "language": "en",
+    "channel_flags": {
+      "is_short_message": false,
+      "message_length": 67
+    },
+    "message_keywords": [
+      "don",
+      "talk",
+      "bot",
+      "speak",
+      "real",
+      "person"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-03-30T22:29:43.494439+00:00",
+  "updated_at": "2026-03-30T22:29:43.494439+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-03-30T22:29:43.495237+00:00",
+      "actor": "ai",
+      "details": "Auto-created from whatsapp message"
+    }
+  ]
+}

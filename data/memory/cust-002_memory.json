@@ -1,0 +1,349 @@
+{
+  "customer_id": "cust-002",
+  "created_at": "2026-03-30T02:07:26.545213+00:00",
+  "last_updated": "2026-04-02T01:55:18.563103+00:00",
+  "interaction_count": 18,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-03-30T22:45:59.782799+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224559-HQKT",
+      "inbound_message": "Hello CloudSync Support,\n\nI recently received my monthly invoice and noticed that the amount is different from what I expected. I'm on the Business plan and was wondering if there were any changes to the pricing structure. Could you also tell me how to download previous invoices from my account?\n\nThanks for your help,\nMark Thompson",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out about your billing.\n\nHere's what I found that should help:\n\n1. What is the refund policy?: CloudSync's refund policy depends on your plan and billing period:\n2. What is my billing cycle?: CloudSync billing cycles depend on your chosen billing period:\n3. Log in to your CloudSync account.\n4. Go to **Settings** > **Billing**.\n5. Click **\"Invoice History\"**.\n6. You will see a list of all past invoices with dates and\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260330-224559-HQKT\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync",
+        "business"
+      ],
+      "entities": [
+        "cloudsync",
+        "business"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T00:59:16.260464+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-005916-IZFS",
+      "inbound_message": "Hello CloudSync Support,\n\nI recently received my monthly invoice and noticed that the amount is different from what I expected. I'm on the Business plan and was wondering if there were any changes to the pricing structure. Could you also tell me how to download previous invoices from my account?\n\nThanks for your help,\nMark Thompson",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out about your billing.\n\nHere's what I found that should help:\n\n1. What is the refund policy?: CloudSync's refund policy depends on your plan and billing period:\n2. What is my billing cycle?: CloudSync billing cycles depend on your chosen billing period:\n3. Log in to your CloudSync account.\n4. Go to **Settings** > **Billing**.\n5. Click **\"Invoice History\"**.\n6. You will see a list of all past invoices with dates and\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-005916-IZFS\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync",
+        "business"
+      ],
+      "entities": [
+        "cloudsync",
+        "business"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:25:36.019571+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022535-JRXJ",
+      "inbound_message": "Hello CloudSync Support,\n\nI recently received my monthly invoice and noticed that the amount is different from what I expected. I'm on the Business plan and was wondering if there were any changes to the pricing structure. Could you also tell me how to download previous invoices from my account?\n\nThanks for your help,\nMark Thompson",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out about your billing.\n\nHere's what I found that should help:\n\n1. What is the refund policy?: CloudSync's refund policy depends on your plan and billing period:\n2. What is my billing cycle?: CloudSync billing cycles depend on your chosen billing period:\n3. Log in to your CloudSync account.\n4. Go to **Settings** > **Billing**.\n5. Click **\"Invoice History\"**.\n6. You will see a list of all past invoices with dates and\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022535-JRXJ\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync",
+        "business"
+      ],
+      "entities": [
+        "cloudsync",
+        "business"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:25:40.834862+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022540-Z0GA",
+      "inbound_message": "Hello CloudSync Support,\n\nI recently received my monthly invoice and noticed that the amount is different from what I expected. I'm on the Business plan and was wondering if there were any changes to the pricing structure. Could you also tell me how to download previous invoices from my account?\n\nThanks for your help,\nMark Thompson",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out about your billing.\n\nHere's what I found that should help:\n\n1. What is the refund policy?: CloudSync's refund policy depends on your plan and billing period:\n2. What is my billing cycle?: CloudSync billing cycles depend on your chosen billing period:\n3. Log in to your CloudSync account.\n4. Go to **Settings** > **Billing**.\n5. Click **\"Invoice History\"**.\n6. You will see a list of all past invoices with dates and\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022540-Z0GA\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync",
+        "business"
+      ],
+      "entities": [
+        "cloudsync",
+        "business"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:26:13.272486+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022613-RX9B",
+      "inbound_message": "Hello CloudSync Support,\n\nI recently received my monthly invoice and noticed that the amount is different from what I expected. I'm on the Business plan and was wondering if there were any changes to the pricing structure. Could you also tell me how to download previous invoices from my account?\n\nThanks for your help,\nMark Thompson",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out about your billing.\n\nHere's what I found that should help:\n\n1. What is the refund policy?: CloudSync's refund policy depends on your plan and billing period:\n2. What is my billing cycle?: CloudSync billing cycles depend on your chosen billing period:\n3. Log in to your CloudSync account.\n4. Go to **Settings** > **Billing**.\n5. Click **\"Invoice History\"**.\n6. You will see a list of all past invoices with dates and\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022613-RX9B\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync",
+        "business"
+      ],
+      "entities": [
+        "cloudsync",
+        "business"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:26:18.168479+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022618-EJ3B",
+      "inbound_message": "Hello CloudSync Support,\n\nI recently received my monthly invoice and noticed that the amount is different from what I expected. I'm on the Business plan and was wondering if there were any changes to the pricing structure. Could you also tell me how to download previous invoices from my account?\n\nThanks for your help,\nMark Thompson",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out about your billing.\n\nHere's what I found that should help:\n\n1. What is the refund policy?: CloudSync's refund policy depends on your plan and billing period:\n2. What is my billing cycle?: CloudSync billing cycles depend on your chosen billing period:\n3. Log in to your CloudSync account.\n4. Go to **Settings** > **Billing**.\n5. Click **\"Invoice History\"**.\n6. You will see a list of all past invoices with dates and\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022618-EJ3B\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync",
+        "business"
+      ],
+      "entities": [
+        "cloudsync",
+        "business"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:53:22.874084+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015322-VJFE",
+      "inbound_message": "Hello CloudSync Support,\n\nI recently received my monthly invoice and noticed that the amount is different from what I expected. I'm on the Business plan and was wondering if there were any changes to the pricing structure. Could you also tell me how to download previous invoices from my account?\n\nThanks for your help,\nMark Thompson",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out about your billing.\n\nHere's what I found that should help:\n\n1. What is the refund policy?: CloudSync's refund policy depends on your plan and billing period:\n2. What is my billing cycle?: CloudSync billing cycles depend on your chosen billing period:\n3. Log in to your CloudSync account.\n4. Go to **Settings** > **Billing**.\n5. Click **\"Invoice History\"**.\n6. You will see a list of all past invoices with dates and\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260402-015322-VJFE\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync",
+        "business"
+      ],
+      "entities": [
+        "cloudsync",
+        "business"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:53:33.960658+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015333-3M5W",
+      "inbound_message": "Hello CloudSync Support,\n\nI recently received my monthly invoice and noticed that the amount is different from what I expected. I'm on the Business plan and was wondering if there were any changes to the pricing structure. Could you also tell me how to download previous invoices from my account?\n\nThanks for your help,\nMark Thompson",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out about your billing.\n\nHere's what I found that should help:\n\n1. What is the refund policy?: CloudSync's refund policy depends on your plan and billing period:\n2. What is my billing cycle?: CloudSync billing cycles depend on your chosen billing period:\n3. Log in to your CloudSync account.\n4. Go to **Settings** > **Billing**.\n5. Click **\"Invoice History\"**.\n6. You will see a list of all past invoices with dates and\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260402-015333-3M5W\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync",
+        "business"
+      ],
+      "entities": [
+        "cloudsync",
+        "business"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:53:57.482664+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015357-RR4B",
+      "inbound_message": "Hello CloudSync Support,\n\nI recently received my monthly invoice and noticed that the amount is different from what I expected. I'm on the Business plan and was wondering if there were any changes to the pricing structure. Could you also tell me how to download previous invoices from my account?\n\nThanks for your help,\nMark Thompson",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out about your billing.\n\nHere's what I found that should help:\n\n1. What is the refund policy?: CloudSync's refund policy depends on your plan and billing period:\n2. What is my billing cycle?: CloudSync billing cycles depend on your chosen billing period:\n3. Log in to your CloudSync account.\n4. Go to **Settings** > **Billing**.\n5. Click **\"Invoice History\"**.\n6. You will see a list of all past invoices with dates and\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260402-015357-RR4B\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync",
+        "business"
+      ],
+      "entities": [
+        "cloudsync",
+        "business"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:55:18.563103+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015518-IQ6Q",
+      "inbound_message": "I received my invoice and the amount looks wrong",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015518-IQ6Q",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "cancellation",
+      "billing",
+      "cloudsync",
+      "business",
+      "bug_report"
+    ],
+    "open_issues": [
+      {
+        "issue": "bug_report: I received my invoice and the amount looks wrong",
+        "channel": "whatsapp",
+        "ticket_id": "TICKET-20260402-015518-IQ6Q",
+        "created_at": "2026-04-02T01:55:18.563103+00:00"
+      }
+    ],
+    "resolved_issues": [],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-03-30T02:07:26.545235+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T20:38:15.461919+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T20:38:43.213296+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T20:48:12.027335+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T20:49:09.000281+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:45.979755+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:48.513079+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:45:57.058497+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:45:59.782799+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T00:59:16.260464+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:36.019571+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:40.834862+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:13.272486+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:18.168479+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:22.874084+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:33.960658+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:57.482664+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:55:18.563103+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      }
+    ],
+    "overall_sentiment": 1.45,
+    "key_entities": {
+      "cloudsync": 16,
+      "business": 16
+    },
+    "summary_text": "Customer has had 18 interaction(s) via email. Overall sentiment is positive (engagement: high). Has 1 open issue(s) requiring attention."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "email",
+      "whatsapp"
+    ],
+    "tone_preference": "professional",
+    "engagement_level": "high",
+    "common_concerns": [
+      "cancellation",
+      "billing",
+      "cloudsync",
+      "business",
+      "bug_report"
+    ],
+    "communication_style": "collaborative",
+    "channels_used": {
+      "email": 17,
+      "whatsapp": 1
+    }
+  }
+}

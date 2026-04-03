@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "response_text": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for your question.\n\nHere's what I found that should help:\n\n1. Overview: This article answers the most common billing and payment\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260330-020446-MMB4\n\nBest regards,\nCloudSync Support",
+  "ticket_id": "TICKET-20260330-020446-MMB4",
+  "channel": "email",
+  "customer_id": "cust-001",
+  "escalation_decision": false,
+  "escalation_reason": "ai_can_handle",
+  "routing_team": null,
+  "response_type": "full_resolution",
+  "outcome": "ai_resolved",
+  "stages": {
+    "analyze_message": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "create_ticket": {
+      "status": "success",
+      "duration_ms": 1
+    },
+    "get_history": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "search_kb": {
+      "status": "success",
+      "duration_ms": 4
+    },
+    "decide_escalation": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "generate_response": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "update_memory": {
+      "status": "success",
+      "duration_ms": 1
+    },
+    "log_interaction": {
+      "status": "success",
+      "duration_ms": 37
+    }
+  },
+  "total_duration_ms": 67,
+  "memory_updated": true,
+  "log_id": "LOG-20260330-020446-2dx",
+  "pipeline_version": "incubation-1.0",
+  "errors": [],
+  "timestamp": "2026-03-30T02:04:46.041908+00:00"
+}

@@ -1,0 +1,339 @@
+{
+  "customer_id": "cust-003",
+  "created_at": "2026-03-30T02:08:04.860866+00:00",
+  "last_updated": "2026-04-02T01:55:39.685870+00:00",
+  "interaction_count": 17,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-03-30T22:45:59.852243+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224559-EEUW",
+      "inbound_message": "Hi team,\n\nI've been a CloudSync user for about two years and I love the product. One thing I'd really appreciate is a dark mode option for the desktop app. I often work late at night and the bright interface can be hard on my eyes.\n\nWould it be possible to add this in a future update?\n\nBest,\nLisa Park",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for your feature suggestion.\n\nHere's what I found that should help:\n\n1. File Sync: CloudSync provides automatic two-way file synchronization across\n2. **What happened**: The same file was edited on two or more\n3. **How to resolve**: Open both versions of the file (the original\n4. **Check your internet connection**: CloudSync requires an active\n5. **Check the CloudSync app status**: Look for the CloudSync icon\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260330-224559-EEUW\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "feature_request",
+        "cloudsync",
+        "desktop app"
+      ],
+      "entities": [
+        "cloudsync",
+        "desktop app"
+      ],
+      "intent": "feature_request",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T00:59:16.311669+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-005916-Y506",
+      "inbound_message": "Hi team,\n\nI've been a CloudSync user for about two years and I love the product. One thing I'd really appreciate is a dark mode option for the desktop app. I often work late at night and the bright interface can be hard on my eyes.\n\nWould it be possible to add this in a future update?\n\nBest,\nLisa Park",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for your feature suggestion.\n\nHere's what I found that should help:\n\n1. File Sync: CloudSync provides automatic two-way file synchronization across\n2. **What happened**: The same file was edited on two or more\n3. **How to resolve**: Open both versions of the file (the original\n4. **Check your internet connection**: CloudSync requires an active\n5. **Check the CloudSync app status**: Look for the CloudSync icon\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-005916-Y506\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "feature_request",
+        "cloudsync",
+        "desktop app"
+      ],
+      "entities": [
+        "cloudsync",
+        "desktop app"
+      ],
+      "intent": "feature_request",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:25:36.077598+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022536-PQHX",
+      "inbound_message": "Hi team,\n\nI've been a CloudSync user for about two years and I love the product. One thing I'd really appreciate is a dark mode option for the desktop app. I often work late at night and the bright interface can be hard on my eyes.\n\nWould it be possible to add this in a future update?\n\nBest,\nLisa Park",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for your feature suggestion.\n\nHere's what I found that should help:\n\n1. File Sync: CloudSync provides automatic two-way file synchronization across\n2. **What happened**: The same file was edited on two or more\n3. **How to resolve**: Open both versions of the file (the original\n4. **Check your internet connection**: CloudSync requires an active\n5. **Check the CloudSync app status**: Look for the CloudSync icon\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022536-PQHX\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "feature_request",
+        "cloudsync",
+        "desktop app"
+      ],
+      "entities": [
+        "cloudsync",
+        "desktop app"
+      ],
+      "intent": "feature_request",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:25:40.898590+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022540-8Q7O",
+      "inbound_message": "Hi team,\n\nI've been a CloudSync user for about two years and I love the product. One thing I'd really appreciate is a dark mode option for the desktop app. I often work late at night and the bright interface can be hard on my eyes.\n\nWould it be possible to add this in a future update?\n\nBest,\nLisa Park",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for your feature suggestion.\n\nHere's what I found that should help:\n\n1. File Sync: CloudSync provides automatic two-way file synchronization across\n2. **What happened**: The same file was edited on two or more\n3. **How to resolve**: Open both versions of the file (the original\n4. **Check your internet connection**: CloudSync requires an active\n5. **Check the CloudSync app status**: Look for the CloudSync icon\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022540-8Q7O\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "feature_request",
+        "cloudsync",
+        "desktop app"
+      ],
+      "entities": [
+        "cloudsync",
+        "desktop app"
+      ],
+      "intent": "feature_request",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:26:13.355357+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022613-1S4U",
+      "inbound_message": "Hi team,\n\nI've been a CloudSync user for about two years and I love the product. One thing I'd really appreciate is a dark mode option for the desktop app. I often work late at night and the bright interface can be hard on my eyes.\n\nWould it be possible to add this in a future update?\n\nBest,\nLisa Park",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for your feature suggestion.\n\nHere's what I found that should help:\n\n1. File Sync: CloudSync provides automatic two-way file synchronization across\n2. **What happened**: The same file was edited on two or more\n3. **How to resolve**: Open both versions of the file (the original\n4. **Check your internet connection**: CloudSync requires an active\n5. **Check the CloudSync app status**: Look for the CloudSync icon\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022613-1S4U\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "feature_request",
+        "cloudsync",
+        "desktop app"
+      ],
+      "entities": [
+        "cloudsync",
+        "desktop app"
+      ],
+      "intent": "feature_request",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:26:18.263642+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022618-0GX9",
+      "inbound_message": "Hi team,\n\nI've been a CloudSync user for about two years and I love the product. One thing I'd really appreciate is a dark mode option for the desktop app. I often work late at night and the bright interface can be hard on my eyes.\n\nWould it be possible to add this in a future update?\n\nBest,\nLisa Park",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for your feature suggestion.\n\nHere's what I found that should help:\n\n1. File Sync: CloudSync provides automatic two-way file synchronization across\n2. **What happened**: The same file was edited on two or more\n3. **How to resolve**: Open both versions of the file (the original\n4. **Check your internet connection**: CloudSync requires an active\n5. **Check the CloudSync app status**: Look for the CloudSync icon\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022618-0GX9\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "feature_request",
+        "cloudsync",
+        "desktop app"
+      ],
+      "entities": [
+        "cloudsync",
+        "desktop app"
+      ],
+      "intent": "feature_request",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:53:22.925284+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015322-U96T",
+      "inbound_message": "Hi team,\n\nI've been a CloudSync user for about two years and I love the product. One thing I'd really appreciate is a dark mode option for the desktop app. I often work late at night and the bright interface can be hard on my eyes.\n\nWould it be possible to add this in a future update?\n\nBest,\nLisa Park",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for your feature suggestion.\n\nHere's what I found that should help:\n\n1. File Sync: CloudSync provides automatic two-way file synchronization across\n2. **What happened**: The same file was edited on two or more\n3. **How to resolve**: Open both versions of the file (the original\n4. **Check your internet connection**: CloudSync requires an active\n5. **Check the CloudSync app status**: Look for the CloudSync icon\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260402-015322-U96T\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "feature_request",
+        "cloudsync",
+        "desktop app"
+      ],
+      "entities": [
+        "cloudsync",
+        "desktop app"
+      ],
+      "intent": "feature_request",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:53:34.010038+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015333-XMBA",
+      "inbound_message": "Hi team,\n\nI've been a CloudSync user for about two years and I love the product. One thing I'd really appreciate is a dark mode option for the desktop app. I often work late at night and the bright interface can be hard on my eyes.\n\nWould it be possible to add this in a future update?\n\nBest,\nLisa Park",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for your feature suggestion.\n\nHere's what I found that should help:\n\n1. File Sync: CloudSync provides automatic two-way file synchronization across\n2. **What happened**: The same file was edited on two or more\n3. **How to resolve**: Open both versions of the file (the original\n4. **Check your internet connection**: CloudSync requires an active\n5. **Check the CloudSync app status**: Look for the CloudSync icon\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260402-015333-XMBA\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "feature_request",
+        "cloudsync",
+        "desktop app"
+      ],
+      "entities": [
+        "cloudsync",
+        "desktop app"
+      ],
+      "intent": "feature_request",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:53:57.560801+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015357-R12A",
+      "inbound_message": "Hi team,\n\nI've been a CloudSync user for about two years and I love the product. One thing I'd really appreciate is a dark mode option for the desktop app. I often work late at night and the bright interface can be hard on my eyes.\n\nWould it be possible to add this in a future update?\n\nBest,\nLisa Park",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for your feature suggestion.\n\nHere's what I found that should help:\n\n1. File Sync: CloudSync provides automatic two-way file synchronization across\n2. **What happened**: The same file was edited on two or more\n3. **How to resolve**: Open both versions of the file (the original\n4. **Check your internet connection**: CloudSync requires an active\n5. **Check the CloudSync app status**: Look for the CloudSync icon\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260402-015357-R12A\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "feature_request",
+        "cloudsync",
+        "desktop app"
+      ],
+      "entities": [
+        "cloudsync",
+        "desktop app"
+      ],
+      "intent": "feature_request",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:55:39.685870+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260402-015539-K39S",
+      "inbound_message": "I want to cancel my subscription right now",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260402-015539-K39S\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our Retention team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "cancellation"
+      ],
+      "entities": [],
+      "intent": "cancellation",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "empty_message",
+      "positive_feedback",
+      "cloudsync",
+      "desktop app",
+      "feature_request",
+      "cancellation"
+    ],
+    "open_issues": [],
+    "resolved_issues": [],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-03-30T02:08:04.860889+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T20:38:43.259252+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T20:48:12.078332+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T20:49:09.051177+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:46.042897+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:48.580809+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:45:57.161956+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:45:59.852243+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T00:59:16.311669+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:36.077598+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:40.898590+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:13.355357+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:18.263642+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:22.925284+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:34.010038+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:57.560801+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:55:39.685870+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      }
+    ],
+    "overall_sentiment": 1.64,
+    "key_entities": {
+      "cloudsync": 15,
+      "desktop app": 15
+    },
+    "summary_text": "Customer has had 17 interaction(s) via email. Overall sentiment is positive (engagement: high)."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "email",
+      "web_form"
+    ],
+    "tone_preference": "professional",
+    "engagement_level": "high",
+    "common_concerns": [
+      "empty_message",
+      "positive_feedback",
+      "cloudsync",
+      "desktop app",
+      "feature_request",
+      "cancellation"
+    ],
+    "communication_style": "collaborative",
+    "channels_used": {
+      "email": 16,
+      "web_form": 1
+    }
+  }
+}

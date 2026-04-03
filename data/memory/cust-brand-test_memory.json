@@ -1,0 +1,288 @@
+{
+  "customer_id": "cust-brand-test",
+  "created_at": "2026-03-30T22:44:51.207770+00:00",
+  "last_updated": "2026-03-30T22:46:03.270727+00:00",
+  "interaction_count": 18,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-03-30T22:44:51.784876+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260330-224451-F0BG",
+      "inbound_message": "How do I reset my password?",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260330-224451-F0BG\n\nThank you for submitting your request. Thank you for your question.\n\nHere's what we recommend:\n\n1. Step 5: Create a New Password: Click the reset link in the email. You will be taken to a page\n2. Go back to the login page.\n3. Click \"Forgot Password\" again.\n4. Enter your email address to receive a fresh reset link.\n5. Use the new link within 24 hours.\n6. **Incorrect password**: Make sure Caps Lock is off and try again.\n\nNext steps:\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-03-30T22:46:02.679771+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224602-U1UR",
+      "inbound_message": "How do I reset my password?",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for your question.\n\nHere's what I found that should help:\n\n1. Step 5: Create a New Password: Click the reset link in the email. You will be taken to a page\n2. Go back to the login page.\n3. Click \"Forgot Password\" again.\n4. Enter your email address to receive a fresh reset link.\n5. Use the new link within 24 hours.\n6. **Incorrect password**: Make sure Caps Lock is off and try again.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260330-224602-U1UR\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-03-30T22:46:02.752632+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260330-224602-AMBX",
+      "inbound_message": "How do I reset my password?",
+      "outbound_response": "Hi Customer! 👋\n\nCreate a New Password: Click the reset link in the email.... → Go back to the login page. → Click \"Forgot Password\" again. → Enter your email address to receive a fresh reset link.\n\nLet me know if you need anything else!\n#TICKET-20260330-224602-AMBX",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-03-30T22:46:02.832233+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260330-224602-Z7MF",
+      "inbound_message": "How do I reset my password?",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260330-224602-Z7MF\n\nThank you for submitting your request. Thank you for your question.\n\nHere's what we recommend:\n\n1. Step 5: Create a New Password: Click the reset link in the email. You will be taken to a page\n2. Go back to the login page.\n3. Click \"Forgot Password\" again.\n4. Enter your email address to receive a fresh reset link.\n5. Use the new link within 24 hours.\n6. **Incorrect password**: Make sure Caps Lock is off and try again.\n\nNext steps:\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-03-30T22:46:02.903631+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224602-YOL6",
+      "inbound_message": "How do I reset my password?",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for your question.\n\nHere's what I found that should help:\n\n1. Step 5: Create a New Password: Click the reset link in the email. You will be taken to a page\n2. Go back to the login page.\n3. Click \"Forgot Password\" again.\n4. Enter your email address to receive a fresh reset link.\n5. Use the new link within 24 hours.\n6. **Incorrect password**: Make sure Caps Lock is off and try again.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260330-224602-YOL6\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-03-30T22:46:02.973533+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260330-224602-THO0",
+      "inbound_message": "How do I reset my password?",
+      "outbound_response": "Hi Customer! 👋\n\nCreate a New Password: Click the reset link in the email.... → Go back to the login page. → Click \"Forgot Password\" again. → Enter your email address to receive a fresh reset link.\n\nLet me know if you need anything else!\n#TICKET-20260330-224602-THO0",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-03-30T22:46:03.046597+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260330-224603-686V",
+      "inbound_message": "How do I reset my password?",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260330-224603-686V\n\nThank you for submitting your request. Thank you for your question.\n\nHere's what we recommend:\n\n1. Step 5: Create a New Password: Click the reset link in the email. You will be taken to a page\n2. Go back to the login page.\n3. Click \"Forgot Password\" again.\n4. Enter your email address to receive a fresh reset link.\n5. Use the new link within 24 hours.\n6. **Incorrect password**: Make sure Caps Lock is off and try again.\n\nNext steps:\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-03-30T22:46:03.112428+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224603-X6WV",
+      "inbound_message": "How do I reset my password?",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for your question.\n\nHere's what I found that should help:\n\n1. Step 5: Create a New Password: Click the reset link in the email. You will be taken to a page\n2. Go back to the login page.\n3. Click \"Forgot Password\" again.\n4. Enter your email address to receive a fresh reset link.\n5. Use the new link within 24 hours.\n6. **Incorrect password**: Make sure Caps Lock is off and try again.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260330-224603-X6WV\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-03-30T22:46:03.196048+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260330-224603-KO31",
+      "inbound_message": "How do I reset my password?",
+      "outbound_response": "Hi Customer! 👋\n\nCreate a New Password: Click the reset link in the email.... → Go back to the login page. → Click \"Forgot Password\" again. → Enter your email address to receive a fresh reset link.\n\nLet me know if you need anything else!\n#TICKET-20260330-224603-KO31",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-03-30T22:46:03.270727+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260330-224603-M4CH",
+      "inbound_message": "How do I reset my password?",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260330-224603-M4CH\n\nThank you for submitting your request. Thank you for your question.\n\nHere's what we recommend:\n\n1. Step 5: Create a New Password: Click the reset link in the email. You will be taken to a page\n2. Go back to the login page.\n3. Click \"Forgot Password\" again.\n4. Enter your email address to receive a fresh reset link.\n5. Use the new link within 24 hours.\n6. **Incorrect password**: Make sure Caps Lock is off and try again.\n\nNext steps:\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "full_resolution",
+      "resolved": true
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "general_question"
+    ],
+    "open_issues": [],
+    "resolved_issues": [],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-03-30T22:44:51.207805+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:51.275785+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:51.345553+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:51.431769+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:51.508916+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:51.570358+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:51.643985+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:51.711985+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:51.784876+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:02.679771+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:02.752632+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:02.832233+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:02.903631+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:02.973533+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:03.046597+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:03.112428+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:03.196048+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:03.270727+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      }
+    ],
+    "overall_sentiment": 0.0,
+    "key_entities": {},
+    "summary_text": "Customer has had 18 interaction(s) via email, whatsapp, web_form. Overall sentiment is neutral (engagement: medium)."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "email",
+      "whatsapp",
+      "web_form"
+    ],
+    "tone_preference": "professional",
+    "engagement_level": "medium",
+    "common_concerns": [
+      "general_question"
+    ],
+    "communication_style": "neutral",
+    "channels_used": {
+      "email": 6,
+      "whatsapp": 6,
+      "web_form": 6
+    }
+  }
+}

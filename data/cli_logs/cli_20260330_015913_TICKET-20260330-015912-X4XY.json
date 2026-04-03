@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "response_text": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our General Support team will be in touch with you shortly.\n\nReference: TICKET-20260330-015912-X4XY\n\nBest regards,\nCloudSync Support",
+  "ticket_id": "TICKET-20260330-015912-X4XY",
+  "channel": "email",
+  "customer_id": "test-customer",
+  "escalation_decision": true,
+  "escalation_reason": "low_confidence",
+  "routing_team": "general_support",
+  "response_type": "escalation_acknowledgment",
+  "outcome": "escalated",
+  "stages": {
+    "analyze_message": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "create_ticket": {
+      "status": "success",
+      "duration_ms": 1
+    },
+    "get_history": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "search_kb": {
+      "status": "success",
+      "duration_ms": 4
+    },
+    "decide_escalation": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "generate_response": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "update_memory": {
+      "status": "success",
+      "duration_ms": 1
+    },
+    "log_interaction": {
+      "status": "success",
+      "duration_ms": 29
+    }
+  },
+  "total_duration_ms": 38,
+  "memory_updated": true,
+  "log_id": "LOG-20260330-015912-ivg",
+  "pipeline_version": "incubation-1.0",
+  "errors": [],
+  "timestamp": "2026-03-30T01:59:12.965221+00:00"
+}

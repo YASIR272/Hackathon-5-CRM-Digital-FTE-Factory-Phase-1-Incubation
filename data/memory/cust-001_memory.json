@@ -1,0 +1,327 @@
+{
+  "customer_id": "cust-001",
+  "created_at": "2026-03-30T02:01:51.989354+00:00",
+  "last_updated": "2026-04-02T01:54:34.585004+00:00",
+  "interaction_count": 23,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-04-01T02:25:40.748985+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022540-F65W",
+      "inbound_message": "Hi,\n\nI've been trying to log into my CloudSync account for the past hour but I can't remember my password. I tried the 'Forgot Password' link but never received the reset email. Can you help me regain access to my account?\n\nMy account email is sarah@example.com.\n\nThanks,\nSarah",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for letting us know about your account issue.\n\nHere's what I found that should help:\n\n1. **Incorrect password**: Make sure Caps Lock is off and try again.\n2. **Account locked**: After 5 consecutive failed login attempts,\n3. **Two-factor authentication...\n4. Go back to the login page.\n5. Click \"Forgot Password\" again.\n6. Enter your email address to receive a fresh reset link.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022540-F65W\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "account_access",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "account_issue",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:25:43.849708+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022543-C9CT",
+      "inbound_message": "Hi,\n\nI've been trying to log into my CloudSync account for the past hour but I can't remember my password. I tried the 'Forgot Password' link but never received the reset email. Can you help me regain access to my account?\n\nMy account email is sarah@example.com.\n\nThanks,\nSarah",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for letting us know about your account issue.\n\nHere's what I found that should help:\n\n1. **Incorrect password**: Make sure Caps Lock is off and try again.\n2. **Account locked**: After 5 consecutive failed login attempts,\n3. **Two-factor authentication...\n4. Go back to the login page.\n5. Click \"Forgot Password\" again.\n6. Enter your email address to receive a fresh reset link.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022543-C9CT\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "account_access",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "account_issue",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:26:13.116072+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022613-S7KA",
+      "inbound_message": "Hi,\n\nI've been trying to log into my CloudSync account for the past hour but I can't remember my password. I tried the 'Forgot Password' link but never received the reset email. Can you help me regain access to my account?\n\nMy account email is sarah@example.com.\n\nThanks,\nSarah",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for letting us know about your account issue.\n\nHere's what I found that should help:\n\n1. **Incorrect password**: Make sure Caps Lock is off and try again.\n2. **Account locked**: After 5 consecutive failed login attempts,\n3. **Two-factor authentication...\n4. Go back to the login page.\n5. Click \"Forgot Password\" again.\n6. Enter your email address to receive a fresh reset link.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022613-S7KA\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "account_access",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "account_issue",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:26:18.066705+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022618-W0P4",
+      "inbound_message": "Hi,\n\nI've been trying to log into my CloudSync account for the past hour but I can't remember my password. I tried the 'Forgot Password' link but never received the reset email. Can you help me regain access to my account?\n\nMy account email is sarah@example.com.\n\nThanks,\nSarah",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for letting us know about your account issue.\n\nHere's what I found that should help:\n\n1. **Incorrect password**: Make sure Caps Lock is off and try again.\n2. **Account locked**: After 5 consecutive failed login attempts,\n3. **Two-factor authentication...\n4. Go back to the login page.\n5. Click \"Forgot Password\" again.\n6. Enter your email address to receive a fresh reset link.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022618-W0P4\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "account_access",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "account_issue",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:26:21.380395+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022621-M8NV",
+      "inbound_message": "Hi,\n\nI've been trying to log into my CloudSync account for the past hour but I can't remember my password. I tried the 'Forgot Password' link but never received the reset email. Can you help me regain access to my account?\n\nMy account email is sarah@example.com.\n\nThanks,\nSarah",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for letting us know about your account issue.\n\nHere's what I found that should help:\n\n1. **Incorrect password**: Make sure Caps Lock is off and try again.\n2. **Account locked**: After 5 consecutive failed login attempts,\n3. **Two-factor authentication...\n4. Go back to the login page.\n5. Click \"Forgot Password\" again.\n6. Enter your email address to receive a fresh reset link.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022621-M8NV\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "account_access",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "account_issue",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:53:22.840808+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015322-KW4U",
+      "inbound_message": "Hi,\n\nI've been trying to log into my CloudSync account for the past hour but I can't remember my password. I tried the 'Forgot Password' link but never received the reset email. Can you help me regain access to my account?\n\nMy account email is sarah@example.com.\n\nThanks,\nSarah",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for letting us know about your account issue.\n\nHere's what I found that should help:\n\n1. **Incorrect password**: Make sure Caps Lock is off and try again.\n2. **Account locked**: After 5 consecutive failed login attempts,\n3. **Two-factor authentication...\n4. Go back to the login page.\n5. Click \"Forgot Password\" again.\n6. Enter your email address to receive a fresh reset link.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260402-015322-KW4U\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "account_access",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "account_issue",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:53:33.911265+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015333-CF6D",
+      "inbound_message": "Hi,\n\nI've been trying to log into my CloudSync account for the past hour but I can't remember my password. I tried the 'Forgot Password' link but never received the reset email. Can you help me regain access to my account?\n\nMy account email is sarah@example.com.\n\nThanks,\nSarah",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for letting us know about your account issue.\n\nHere's what I found that should help:\n\n1. **Incorrect password**: Make sure Caps Lock is off and try again.\n2. **Account locked**: After 5 consecutive failed login attempts,\n3. **Two-factor authentication...\n4. Go back to the login page.\n5. Click \"Forgot Password\" again.\n6. Enter your email address to receive a fresh reset link.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260402-015333-CF6D\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "account_access",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "account_issue",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:53:36.172806+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015336-BQ77",
+      "inbound_message": "Hi,\n\nI've been trying to log into my CloudSync account for the past hour but I can't remember my password. I tried the 'Forgot Password' link but never received the reset email. Can you help me regain access to my account?\n\nMy account email is sarah@example.com.\n\nThanks,\nSarah",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for letting us know about your account issue.\n\nHere's what I found that should help:\n\n1. **Incorrect password**: Make sure Caps Lock is off and try again.\n2. **Account locked**: After 5 consecutive failed login attempts,\n3. **Two-factor authentication...\n4. Go back to the login page.\n5. Click \"Forgot Password\" again.\n6. Enter your email address to receive a fresh reset link.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260402-015336-BQ77\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "account_access",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "account_issue",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:53:57.396981+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015357-7007",
+      "inbound_message": "Hi,\n\nI've been trying to log into my CloudSync account for the past hour but I can't remember my password. I tried the 'Forgot Password' link but never received the reset email. Can you help me regain access to my account?\n\nMy account email is sarah@example.com.\n\nThanks,\nSarah",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for letting us know about your account issue.\n\nHere's what I found that should help:\n\n1. **Incorrect password**: Make sure Caps Lock is off and try again.\n2. **Account locked**: After 5 consecutive failed login attempts,\n3. **Two-factor authentication...\n4. Go back to the login page.\n5. Click \"Forgot Password\" again.\n6. Enter your email address to receive a fresh reset link.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260402-015357-7007\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 2.0,
+      "topics_discussed": [
+        "account_access",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "account_issue",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:54:34.585004+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015434-W3DO",
+      "inbound_message": "How do I reset my password?",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for your question.\n\nHere's what I found that should help:\n\n1. Step 5: Create a New Password: Click the reset link in the email. You will be taken to a page\n2. Go back to the login page.\n3. Click \"Forgot Password\" again.\n4. Enter your email address to receive a fresh reset link.\n5. Use the new link within 24 hours.\n6. **Incorrect password**: Make sure Caps Lock is off and try again.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260402-015434-W3DO\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "full_resolution",
+      "resolved": true
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "general_question",
+      "account_access",
+      "cloudsync"
+    ],
+    "open_issues": [],
+    "resolved_issues": [],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-03-30T20:38:15.440746+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T20:38:43.153930+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T20:48:11.976018+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T20:49:08.947544+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:45.914788+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:48.430018+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:45:56.985238+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:45:59.719264+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T00:59:16.208890+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:35.954419+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:40.748985+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:43.849708+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:13.116072+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:18.066705+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:21.380395+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:22.840808+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:33.911265+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:36.172806+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:57.396981+00:00",
+        "sentiment_score": 2.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:54:34.585004+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      }
+    ],
+    "overall_sentiment": 1.64,
+    "key_entities": {
+      "cloudsync": 19
+    },
+    "summary_text": "Customer has had 23 interaction(s) via email. Overall sentiment is positive (engagement: high)."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "email"
+    ],
+    "tone_preference": "professional",
+    "engagement_level": "high",
+    "common_concerns": [
+      "general_question",
+      "account_access",
+      "cloudsync"
+    ],
+    "communication_style": "collaborative",
+    "channels_used": {
+      "email": 23
+    }
+  }
+}

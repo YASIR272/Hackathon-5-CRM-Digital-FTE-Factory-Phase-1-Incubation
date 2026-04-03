@@ -1,0 +1,110 @@
+{
+  "customer_id": "cust-acl07-memory",
+  "created_at": "2026-04-02T01:53:33.715691+00:00",
+  "last_updated": "2026-04-02T01:53:33.831462+00:00",
+  "interaction_count": 3,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-04-02T01:53:33.715724+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015333-1766",
+      "inbound_message": "Hi, my files aren't syncing to the cloud from my desktop.",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our General Support team will be in touch with you shortly.\n\nReference: TICKET-20260402-015333-1766\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:33.773479+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015333-WWXK",
+      "inbound_message": "Hey, still having the sync problem from earlier. Any update?",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015333-WWXK",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:33.831462+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260402-015333-CSFV",
+      "inbound_message": "Third attempt re sync issue. Tried email and WhatsApp. Frustrating.",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260402-015333-CSFV\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our Technical team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "general_inquiry",
+      "bug_report"
+    ],
+    "open_issues": [
+      {
+        "issue": "bug_report: Hey, still having the sync problem from earlier. Any update?",
+        "channel": "whatsapp",
+        "ticket_id": "TICKET-20260402-015333-WWXK",
+        "created_at": "2026-04-02T01:53:33.773479+00:00"
+      }
+    ],
+    "resolved_issues": [],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-04-02T01:53:33.715724+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:33.773479+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:33.831462+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      }
+    ],
+    "overall_sentiment": -0.33,
+    "key_entities": {},
+    "summary_text": "Customer has had 3 interaction(s) via email, whatsapp. Overall sentiment is neutral (engagement: medium). Has 1 open issue(s) requiring attention."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "email",
+      "whatsapp",
+      "web_form"
+    ],
+    "tone_preference": "professional",
+    "engagement_level": "medium",
+    "common_concerns": [
+      "general_inquiry",
+      "bug_report"
+    ],
+    "communication_style": "neutral",
+    "channels_used": {
+      "email": 1,
+      "whatsapp": 1,
+      "web_form": 1
+    }
+  }
+}

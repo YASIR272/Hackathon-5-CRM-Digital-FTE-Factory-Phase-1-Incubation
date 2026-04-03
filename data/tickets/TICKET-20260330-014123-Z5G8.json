@@ -1,0 +1,38 @@
+{
+  "id": "TICKET-20260330-014123-Z5G8",
+  "customer_id": "cust-repeat-001",
+  "channel": "web_form",
+  "priority": "P3",
+  "category": "billing/inquiry",
+  "status": "open",
+  "message": {
+    "customer_id": "cust-repeat-001",
+    "channel": "web_form",
+    "body": "I need help understanding my billing statement."
+  },
+  "analysis": {
+    "intent": "billing_inquiry",
+    "sentiment": 0.0,
+    "sentiment_label": "neutral",
+    "urgency": "medium",
+    "confidence": 0.48,
+    "entities": [],
+    "language": "en",
+    "channel_flags": {
+      "has_subject": false,
+      "has_metadata": false
+    }
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-03-30T01:41:23.513902+00:00",
+  "updated_at": "2026-03-30T01:41:23.513902+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-03-30T01:41:23.514205+00:00",
+      "actor": "ai",
+      "details": "Auto-created from web_form message"
+    }
+  ]
+}

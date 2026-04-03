@@ -1,0 +1,43 @@
+{
+  "id": "TICKET-20260328-023547-OXED",
+  "customer_id": "cust-003",
+  "channel": "web_form",
+  "priority": "P3",
+  "category": "support/bug",
+  "status": "open",
+  "message": {
+    "customer_id": "cust-003",
+    "channel": "web_form",
+    "body": "The file sync feature crashes with error CODE-4421 every time I try to upload a document.",
+    "timestamp": "2026-03-27T12:00:00Z",
+    "subject": "Sync crash"
+  },
+  "analysis": {
+    "intent": "bug_report",
+    "sentiment": -2.0,
+    "sentiment_label": "very_negative",
+    "urgency": "medium",
+    "confidence": 0.55,
+    "entities": [
+      "file sync",
+      "error:CODE-4421"
+    ],
+    "language": "en",
+    "channel_flags": {
+      "has_subject": true,
+      "has_metadata": false
+    }
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-03-28T02:35:47.755064+00:00",
+  "updated_at": "2026-03-28T02:35:47.755064+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-03-28T02:35:47.755537+00:00",
+      "actor": "ai",
+      "details": "Auto-created from web_form message"
+    }
+  ]
+}

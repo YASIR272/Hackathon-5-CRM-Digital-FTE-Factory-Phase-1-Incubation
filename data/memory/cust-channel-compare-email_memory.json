@@ -1,0 +1,258 @@
+{
+  "customer_id": "cust-channel-compare-email",
+  "created_at": "2026-03-30T22:35:18.891847+00:00",
+  "last_updated": "2026-04-02T01:54:03.684523+00:00",
+  "interaction_count": 12,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-03-30T22:35:19.253301+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-223519-BQ9K",
+      "inbound_message": "I have a question about my invoice. How can I download previous months' invoices from my account?",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for your question.\n\nHere's what I found that should help:\n\n1. Log in to your CloudSync account.\n2. Go to **Settings** > **Billing**.\n3. Click **\"Invoice History\"**.\n4. You will see a list of all past invoices with dates and\n5. Click **\"Download PDF\"** next to any invoice to save a copy.\n6. Go to Settings > Account > Data Export.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260330-223519-BQ9K\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-03-30T22:36:00.585897+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-223600-0NC6",
+      "inbound_message": "How do I reset my password? I tried the forgot password link but never received the email. Can you help?",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for letting us know about your account issue.\n\nHere's what I found that should help:\n\n1. Go back to the login page.\n2. Click \"Forgot Password\" again.\n3. Enter your email address to receive a fresh reset link.\n4. Use the new link within 24 hours.\n5. **Incorrect password**: Make sure Caps Lock is off and try again.\n6. **Account locked**: After 5 consecutive failed login attempts,\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260330-223600-0NC6\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "account_access"
+      ],
+      "entities": [],
+      "intent": "account_issue",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-03-30T22:36:00.822427+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-223600-S0EN",
+      "inbound_message": "Files aren't syncing between my desktop and mobile. I've tried restarting the app but it still doesn't work.",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Technical team will be in touch with you shortly.\n\nReference: TICKET-20260330-223600-S0EN\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-03-30T22:36:01.018044+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-223600-9U0D",
+      "inbound_message": "I have a question about my invoice. How can I download previous months' invoices from my account?",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for your question.\n\nHere's what I found that should help:\n\n1. Log in to your CloudSync account.\n2. Go to **Settings** > **Billing**.\n3. Click **\"Invoice History\"**.\n4. You will see a list of all past invoices with dates and\n5. Click **\"Download PDF\"** next to any invoice to save a copy.\n6. Go to Settings > Account > Data Export.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260330-223600-9U0D\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T01:44:43.411124+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-014443-1K1O",
+      "inbound_message": "How do I reset my password? I tried the forgot password link but never received the email. Can you help?",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for letting us know about your account issue.\n\nHere's what I found that should help:\n\n1. Go back to the login page.\n2. Click \"Forgot Password\" again.\n3. Enter your email address to receive a fresh reset link.\n4. Use the new link within 24 hours.\n5. **Incorrect password**: Make sure Caps Lock is off and try again.\n6. **Account locked**: After 5 consecutive failed login attempts,\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-014443-1K1O\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "account_access"
+      ],
+      "entities": [],
+      "intent": "account_issue",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T01:44:43.586185+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-014443-V5VO",
+      "inbound_message": "Files aren't syncing between my desktop and mobile. I've tried restarting the app but it still doesn't work.",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Technical team will be in touch with you shortly.\n\nReference: TICKET-20260401-014443-V5VO\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T01:44:43.753790+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-014443-IIQ3",
+      "inbound_message": "I have a question about my invoice. How can I download previous months' invoices from my account?",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for your question.\n\nHere's what I found that should help:\n\n1. Log in to your CloudSync account.\n2. Go to **Settings** > **Billing**.\n3. Click **\"Invoice History\"**.\n4. You will see a list of all past invoices with dates and\n5. Click **\"Download PDF\"** next to any invoice to save a copy.\n6. Go to Settings > Account > Data Export.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-014443-IIQ3\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:54:03.292793+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015403-PRWY",
+      "inbound_message": "How do I reset my password? I tried the forgot password link but never received the email. Can you help?",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for letting us know about your account issue.\n\nHere's what I found that should help:\n\n1. Go back to the login page.\n2. Click \"Forgot Password\" again.\n3. Enter your email address to receive a fresh reset link.\n4. Use the new link within 24 hours.\n5. **Incorrect password**: Make sure Caps Lock is off and try again.\n6. **Account locked**: After 5 consecutive failed login attempts,\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260402-015403-PRWY\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "account_access"
+      ],
+      "entities": [],
+      "intent": "account_issue",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:54:03.494304+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015403-1OUT",
+      "inbound_message": "Files aren't syncing between my desktop and mobile. I've tried restarting the app but it still doesn't work.",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Technical team will be in touch with you shortly.\n\nReference: TICKET-20260402-015403-1OUT\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:54:03.684523+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015403-P41D",
+      "inbound_message": "I have a question about my invoice. How can I download previous months' invoices from my account?",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for your question.\n\nHere's what I found that should help:\n\n1. Log in to your CloudSync account.\n2. Go to **Settings** > **Billing**.\n3. Click **\"Invoice History\"**.\n4. You will see a list of all past invoices with dates and\n5. Click **\"Download PDF\"** next to any invoice to save a copy.\n6. Go to Settings > Account > Data Export.\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260402-015403-P41D\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "full_resolution",
+      "resolved": true
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "account_access",
+      "bug_report",
+      "general_question"
+    ],
+    "open_issues": [],
+    "resolved_issues": [],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-03-30T22:35:18.891870+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:35:19.054438+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:35:19.253301+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:36:00.585897+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:36:00.822427+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:36:01.018044+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T01:44:43.411124+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T01:44:43.586185+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T01:44:43.753790+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:54:03.292793+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:54:03.494304+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:54:03.684523+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      }
+    ],
+    "overall_sentiment": 0.0,
+    "key_entities": {},
+    "summary_text": "Customer has had 12 interaction(s) via email. Overall sentiment is neutral (engagement: medium)."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "email"
+    ],
+    "tone_preference": "professional",
+    "engagement_level": "medium",
+    "common_concerns": [
+      "account_access",
+      "bug_report",
+      "general_question"
+    ],
+    "communication_style": "neutral",
+    "channels_used": {
+      "email": 12
+    }
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "customer_id": "cust-repeat-001",
+  "created_at": "2026-03-30T01:39:08.369285+00:00",
+  "last_updated": "2026-04-02T01:54:02.342372+00:00",
+  "interaction_count": 52,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-04-01T02:26:21.311115+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260401-022620-UN0O",
+      "inbound_message": "This is the third time I'm reaching out about the same sync problem. I originally emailed about this, then tried WhatsApp, and now I'm using your web form. My files STILL aren't syncing and I'm running out of patience. My customer ID is cust-repeat-001 and my open ticket is TICKET-20260326-143200-M9P2. I need someone to actually look at this.",
+      "outbound_response": "Hello Sarah Mitchell,\n\nYour ticket: TICKET-20260401-022620-UN0O\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our Customer Success team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:31.204174+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015323-BAYK",
+      "inbound_message": "Hi again,\n\nI contacted you two days ago about the file sync issue on my account (cust-repeat-001). The problem is still happening — files on my laptop aren't syncing to the cloud. I followed all the steps your team suggested but nothing has changed.\n\nThis is really frustrating. I need this resolved urgently as I'm falling behind on work.\n\nSarah Mitchell",
+      "outbound_response": "Dear Sarah Mitchell,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Customer Success team will be in touch with you shortly.\n\nReference: TICKET-20260402-015323-BAYK\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "file sync"
+      ],
+      "entities": [
+        "file sync"
+      ],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:32.619287+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260402-015332-4PDC",
+      "inbound_message": "This is the third time I'm reaching out about the same sync problem. I originally emailed about this, then tried WhatsApp, and now I'm using your web form. My files STILL aren't syncing and I'm running out of patience. My customer ID is cust-repeat-001 and my open ticket is TICKET-20260326-143200-M9P2. I need someone to actually look at this.",
+      "outbound_response": "Hello Sarah Mitchell,\n\nYour ticket: TICKET-20260402-015332-4PDC\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our Customer Success team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:32.870099+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015332-L6Y8",
+      "inbound_message": "Hi again,\n\nI contacted you two days ago about the file sync issue on my account (cust-repeat-001). The problem is still happening — files on my laptop aren't syncing to the cloud. I followed all the steps your team suggested but nothing has changed.\n\nThis is really frustrating. I need this resolved urgently as I'm falling behind on work.\n\nSarah Mitchell",
+      "outbound_response": "Dear Sarah Mitchell,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Customer Success team will be in touch with you shortly.\n\nReference: TICKET-20260402-015332-L6Y8\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "file sync"
+      ],
+      "entities": [
+        "file sync"
+      ],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:34.701445+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015334-ZL6Y",
+      "inbound_message": "Hi again,\n\nI contacted you two days ago about the file sync issue on my account (cust-repeat-001). The problem is still happening — files on my laptop aren't syncing to the cloud. I followed all the steps your team suggested but nothing has changed.\n\nThis is really frustrating. I need this resolved urgently as I'm falling behind on work.\n\nSarah Mitchell",
+      "outbound_response": "Dear Sarah Mitchell,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Customer Success team will be in touch with you shortly.\n\nReference: TICKET-20260402-015334-ZL6Y\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "file sync"
+      ],
+      "entities": [
+        "file sync"
+      ],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:36.122410+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260402-015335-MO61",
+      "inbound_message": "This is the third time I'm reaching out about the same sync problem. I originally emailed about this, then tried WhatsApp, and now I'm using your web form. My files STILL aren't syncing and I'm running out of patience. My customer ID is cust-repeat-001 and my open ticket is TICKET-20260326-143200-M9P2. I need someone to actually look at this.",
+      "outbound_response": "Hello Sarah Mitchell,\n\nYour ticket: TICKET-20260402-015335-MO61\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our Customer Success team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:58.260699+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015357-5IDA",
+      "inbound_message": "Hi again,\n\nI contacted you two days ago about the file sync issue on my account (cust-repeat-001). The problem is still happening — files on my laptop aren't syncing to the cloud. I followed all the steps your team suggested but nothing has changed.\n\nThis is really frustrating. I need this resolved urgently as I'm falling behind on work.\n\nSarah Mitchell",
+      "outbound_response": "Dear Sarah Mitchell,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Customer Success team will be in touch with you shortly.\n\nReference: TICKET-20260402-015357-5IDA\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "file sync"
+      ],
+      "entities": [
+        "file sync"
+      ],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:54:00.500491+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260402-015400-H06M",
+      "inbound_message": "This is the third time I'm reaching out about the same sync problem. I originally emailed about this, then tried WhatsApp, and now I'm using your web form. My files STILL aren't syncing and I'm running out of patience. My customer ID is cust-repeat-001 and my open ticket is TICKET-20260326-143200-M9P2. I need someone to actually look at this.",
+      "outbound_response": "Hello Sarah Mitchell,\n\nYour ticket: TICKET-20260402-015400-H06M\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our Customer Success team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:54:01.387686+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015401-3F0F",
+      "inbound_message": "Hi again,\n\nI contacted you two days ago about the file sync issue on my account (cust-repeat-001). The problem is still happening — files on my laptop aren't syncing to the cloud. I followed all the steps your team suggested but nothing has changed.\n\nThis is really frustrating. I need this resolved urgently as I'm falling behind on work.\n\nSarah Mitchell",
+      "outbound_response": "Dear Sarah Mitchell,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Customer Success team will be in touch with you shortly.\n\nReference: TICKET-20260402-015401-3F0F\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "file sync"
+      ],
+      "entities": [
+        "file sync"
+      ],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:54:02.342372+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260402-015402-MG1H",
+      "inbound_message": "This is the third time I'm reaching out about the same sync problem. I originally emailed about this, then tried WhatsApp, and now I'm using your web form. My files STILL aren't syncing and I'm running out of patience. My customer ID is cust-repeat-001 and my open ticket is TICKET-20260326-143200-M9P2. I need someone to actually look at this.",
+      "outbound_response": "Hello Sarah Mitchell,\n\nYour ticket: TICKET-20260402-015402-MG1H\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our Customer Success team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "general_question",
+      "billing",
+      "cancellation",
+      "general_inquiry",
+      "bug_report",
+      "file sync"
+    ],
+    "open_issues": [
+      {
+        "issue": "cancellation: I want to cancel my subscription immediately. This service is terrible.",
+        "channel": "email",
+        "ticket_id": "TICKET-20260330-014123-1KS3",
+        "created_at": "2026-03-30T01:41:23.621583+00:00"
+      },
+      {
+        "issue": "bug_report: Hi again,\n\nI contacted you two days ago about the file sync issue on my account ",
+        "channel": "email",
+        "ticket_id": "TICKET-20260330-203843-AD99",
+        "created_at": "2026-03-30T20:38:44.190007+00:00"
+      },
+      {
+        "issue": "bug_report: This is the third time I'm reaching out about the same sync problem. I originall",
+        "channel": "web_form",
+        "ticket_id": "TICKET-20260330-222056-XCGR",
+        "created_at": "2026-03-30T22:20:56.635172+00:00"
+      }
+    ],
+    "resolved_issues": [],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-04-01T01:40:44.525073+00:00",
+        "sentiment_score": -1.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:37.208627+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:39.391124+00:00",
+        "sentiment_score": -1.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:39.711190+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:41.891929+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:43.780022+00:00",
+        "sentiment_score": -1.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:14.228164+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:16.157023+00:00",
+        "sentiment_score": -1.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:16.593568+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:19.325126+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:21.311115+00:00",
+        "sentiment_score": -1.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:31.204174+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:32.619287+00:00",
+        "sentiment_score": -1.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:32.870099+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:34.701445+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:36.122410+00:00",
+        "sentiment_score": -1.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:58.260699+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:54:00.500491+00:00",
+        "sentiment_score": -1.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-02T01:54:01.387686+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:54:02.342372+00:00",
+        "sentiment_score": -1.0,
+        "channel": "web_form"
+      }
+    ],
+    "overall_sentiment": -1.0,
+    "key_entities": {
+      "file sync": 22
+    },
+    "summary_text": "Customer has had 52 interaction(s) via email, web_form. Overall sentiment is negative (engagement: low). Has 3 open issue(s) requiring attention."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "email",
+      "web_form"
+    ],
+    "tone_preference": "professional",
+    "engagement_level": "low",
+    "common_concerns": [
+      "general_question",
+      "billing",
+      "cancellation",
+      "general_inquiry",
+      "bug_report",
+      "file sync"
+    ],
+    "communication_style": "supportive",
+    "channels_used": {
+      "email": 31,
+      "web_form": 21
+    }
+  }
+}

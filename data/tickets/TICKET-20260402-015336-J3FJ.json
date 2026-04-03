@@ -1,0 +1,54 @@
+{
+  "id": "TICKET-20260402-015336-J3FJ",
+  "customer_id": "cust-015",
+  "channel": "web_form",
+  "priority": "P3",
+  "category": "support/bug",
+  "status": "open",
+  "message": {
+    "channel": "web_form",
+    "customer_id": "cust-015",
+    "subject": "Sync not working between desktop and mobile",
+    "body": "I installed CloudSync on both my Windows desktop and Android phone. When I save a file on my desktop, it doesn't appear on my phone for several hours. Sometimes it never syncs at all. I've tried restarting both apps and checking my internet connection but the problem persists.",
+    "timestamp": "2026-03-27T09:00:00Z"
+  },
+  "analysis": {
+    "intent": "bug_report",
+    "sentiment": -1.0,
+    "sentiment_label": "negative",
+    "urgency": "medium",
+    "confidence": 0.68,
+    "entities": [
+      "cloudsync"
+    ],
+    "language": "en",
+    "channel_flags": {
+      "has_subject": true,
+      "has_metadata": false
+    },
+    "message_keywords": [
+      "installed",
+      "cloudsync",
+      "windows",
+      "desktop",
+      "android",
+      "phone",
+      "save",
+      "file",
+      "doesn",
+      "appear"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-04-02T01:53:36.257287+00:00",
+  "updated_at": "2026-04-02T01:53:36.257287+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-04-02T01:53:36.257619+00:00",
+      "actor": "ai",
+      "details": "Auto-created from web_form message"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "TICKET-20260402-015403-OOX9",
+  "customer_id": "cust-channel-compare-web_form",
+  "channel": "web_form",
+  "priority": "P3",
+  "category": "support/account",
+  "status": "open",
+  "message": {
+    "customer_id": "cust-channel-compare-web_form",
+    "channel": "web_form",
+    "body": "How do I reset my password? I tried the forgot password link but never received the email. Can you help?"
+  },
+  "analysis": {
+    "intent": "account_issue",
+    "sentiment": 0.0,
+    "sentiment_label": "neutral",
+    "urgency": "medium",
+    "confidence": 0.66,
+    "entities": [],
+    "language": "en",
+    "channel_flags": {
+      "has_subject": false,
+      "has_metadata": false
+    },
+    "message_keywords": [
+      "reset",
+      "password",
+      "tried",
+      "forgot",
+      "link",
+      "never",
+      "received",
+      "email"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-04-02T01:54:03.404966+00:00",
+  "updated_at": "2026-04-02T01:54:03.404966+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-04-02T01:54:03.405337+00:00",
+      "actor": "ai",
+      "details": "Auto-created from web_form message"
+    }
+  ]
+}

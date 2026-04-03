@@ -1,0 +1,294 @@
+{
+  "customer_id": "cust-013",
+  "created_at": "2026-03-30T22:20:55.818263+00:00",
+  "last_updated": "2026-04-02T01:54:01.625695+00:00",
+  "interaction_count": 22,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-04-01T02:25:39.909763+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022539-FHST",
+      "inbound_message": "I don't want to talk to a bot. Can I please speak to a real person?",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-022539-FHST",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:25:42.372465+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022542-7TJL",
+      "inbound_message": "I don't want to talk to a bot. Can I please speak to a real person?",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-022542-7TJL",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:26:14.754312+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022614-YT1M",
+      "inbound_message": "I don't want to talk to a bot. Can I please speak to a real person?",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-022614-YT1M",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:26:16.801726+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022616-K3MM",
+      "inbound_message": "I don't want to talk to a bot. Can I please speak to a real person?",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-022616-K3MM",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:26:19.902487+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022619-W9YE",
+      "inbound_message": "I don't want to talk to a bot. Can I please speak to a real person?",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-022619-W9YE",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:31.503956+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015331-56CP",
+      "inbound_message": "I don't want to talk to a bot. Can I please speak to a real person?",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015331-56CP",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:33.030525+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015332-CVQ4",
+      "inbound_message": "I don't want to talk to a bot. Can I please speak to a real person?",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015332-CVQ4",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:35.041908+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015335-Q70E",
+      "inbound_message": "I don't want to talk to a bot. Can I please speak to a real person?",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015335-Q70E",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:59.105425+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015359-QF50",
+      "inbound_message": "I don't want to talk to a bot. Can I please speak to a real person?",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015359-QF50",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:54:01.625695+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015401-TTRV",
+      "inbound_message": "I don't want to talk to a bot. Can I please speak to a real person?",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015401-TTRV",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question"
+      ],
+      "entities": [],
+      "intent": "question",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "general_question"
+    ],
+    "open_issues": [],
+    "resolved_issues": [],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-03-30T22:23:39.754281+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:29:43.520794+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:47.344524+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:49.465982+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:45:58.508589+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:00.757026+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T01:05:29.278280+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T01:38:26.293165+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T01:40:43.705663+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:37.595220+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:39.909763+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:42.372465+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:14.754312+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:16.801726+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:19.902487+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:31.503956+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:33.030525+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:35.041908+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:59.105425+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:54:01.625695+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      }
+    ],
+    "overall_sentiment": 0.0,
+    "key_entities": {},
+    "summary_text": "Customer has had 22 interaction(s) via whatsapp. Overall sentiment is neutral (engagement: medium)."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "whatsapp"
+    ],
+    "tone_preference": "casual",
+    "engagement_level": "medium",
+    "common_concerns": [
+      "general_question"
+    ],
+    "communication_style": "neutral",
+    "channels_used": {
+      "whatsapp": 22
+    }
+  }
+}

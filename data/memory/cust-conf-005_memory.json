@@ -1,0 +1,118 @@
+{
+  "customer_id": "cust-conf-005",
+  "created_at": "2026-03-30T22:29:44.350335+00:00",
+  "last_updated": "2026-04-02T01:54:02.688593+00:00",
+  "interaction_count": 4,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-03-30T22:29:44.350359+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260330-222944-M6GD",
+      "inbound_message": "blah blah something something",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260330-222944-M6GD\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our General Support team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T01:38:27.346799+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260401-013827-S7FK",
+      "inbound_message": "blah blah something something",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260401-013827-S7FK\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our General Support team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T01:40:44.887509+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260401-014044-LWY8",
+      "inbound_message": "blah blah something something",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260401-014044-LWY8\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our General Support team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:54:02.688593+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260402-015402-V1K0",
+      "inbound_message": "blah blah something something",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260402-015402-V1K0\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our General Support team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "general_inquiry"
+    ],
+    "open_issues": [],
+    "resolved_issues": [],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-03-30T22:29:44.350359+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-01T01:38:27.346799+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-01T01:40:44.887509+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-02T01:54:02.688593+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      }
+    ],
+    "overall_sentiment": 0.0,
+    "key_entities": {},
+    "summary_text": "Customer has had 4 interaction(s) via web_form. Overall sentiment is neutral (engagement: medium)."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "web_form"
+    ],
+    "tone_preference": "neutral",
+    "engagement_level": "medium",
+    "common_concerns": [
+      "general_inquiry"
+    ],
+    "communication_style": "neutral",
+    "channels_used": {
+      "web_form": 4
+    }
+  }
+}

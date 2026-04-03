@@ -1,0 +1,337 @@
+{
+  "customer_id": "cust-repeat-002",
+  "created_at": "2026-03-30T01:41:23.379142+00:00",
+  "last_updated": "2026-04-02T01:54:01.877271+00:00",
+  "interaction_count": 22,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-04-01T01:38:26.543938+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-013826-5TZ0",
+      "inbound_message": "Hey it's James again. Still having issues with my account. The billing problem from last week hasn't been sorted and now my team can't access shared folders either. What's going on?",
+      "outbound_response": "Hi James Chen! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-013826-5TZ0",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "shared folders"
+      ],
+      "entities": [
+        "shared folders"
+      ],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T01:40:43.989907+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-014043-ZAAA",
+      "inbound_message": "Hey it's James again. Still having issues with my account. The billing problem from last week hasn't been sorted and now my team can't access shared folders either. What's going on?",
+      "outbound_response": "Hi James Chen! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-014043-ZAAA",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "shared folders"
+      ],
+      "entities": [
+        "shared folders"
+      ],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:25:38.010792+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022537-RHPJ",
+      "inbound_message": "Hey it's James again. Still having issues with my account. The billing problem from last week hasn't been sorted and now my team can't access shared folders either. What's going on?",
+      "outbound_response": "Hi James Chen! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-022537-RHPJ",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "shared folders"
+      ],
+      "entities": [
+        "shared folders"
+      ],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:25:42.859757+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022542-ONNU",
+      "inbound_message": "Hey it's James again. Still having issues with my account. The billing problem from last week hasn't been sorted and now my team can't access shared folders either. What's going on?",
+      "outbound_response": "Hi James Chen! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-022542-ONNU",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "shared folders"
+      ],
+      "entities": [
+        "shared folders"
+      ],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:26:15.204879+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022614-FC5O",
+      "inbound_message": "Hey it's James again. Still having issues with my account. The billing problem from last week hasn't been sorted and now my team can't access shared folders either. What's going on?",
+      "outbound_response": "Hi James Chen! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-022614-FC5O",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "shared folders"
+      ],
+      "entities": [
+        "shared folders"
+      ],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:26:20.375749+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022620-GGY8",
+      "inbound_message": "Hey it's James again. Still having issues with my account. The billing problem from last week hasn't been sorted and now my team can't access shared folders either. What's going on?",
+      "outbound_response": "Hi James Chen! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-022620-GGY8",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "shared folders"
+      ],
+      "entities": [
+        "shared folders"
+      ],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:31.836478+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015331-NVYO",
+      "inbound_message": "Hey it's James again. Still having issues with my account. The billing problem from last week hasn't been sorted and now my team can't access shared folders either. What's going on?",
+      "outbound_response": "Hi James Chen! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015331-NVYO",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "shared folders"
+      ],
+      "entities": [
+        "shared folders"
+      ],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:35.420537+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015335-HCM4",
+      "inbound_message": "Hey it's James again. Still having issues with my account. The billing problem from last week hasn't been sorted and now my team can't access shared folders either. What's going on?",
+      "outbound_response": "Hi James Chen! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015335-HCM4",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "shared folders"
+      ],
+      "entities": [
+        "shared folders"
+      ],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:59.756622+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015359-TSJZ",
+      "inbound_message": "Hey it's James again. Still having issues with my account. The billing problem from last week hasn't been sorted and now my team can't access shared folders either. What's going on?",
+      "outbound_response": "Hi James Chen! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015359-TSJZ",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "shared folders"
+      ],
+      "entities": [
+        "shared folders"
+      ],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:54:01.877271+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015401-06XH",
+      "inbound_message": "Hey it's James again. Still having issues with my account. The billing problem from last week hasn't been sorted and now my team can't access shared folders either. What's going on?",
+      "outbound_response": "Hi James Chen! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015401-06XH",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "shared folders"
+      ],
+      "entities": [
+        "shared folders"
+      ],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "general_inquiry",
+      "bug_report",
+      "shared folders"
+    ],
+    "open_issues": [
+      {
+        "issue": "bug_report: Hey it's James again. Still having issues with my account. The billing problem f",
+        "channel": "whatsapp",
+        "ticket_id": "TICKET-20260330-222055-WVHE",
+        "created_at": "2026-03-30T22:20:56.078301+00:00"
+      }
+    ],
+    "resolved_issues": [],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-03-30T01:57:44.473798+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:20:56.078301+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:22:52.163603+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:23:40.025994+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:29:43.727243+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:47.633676+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:49.753346+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:45:58.873191+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:01.075230+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T01:05:29.692066+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T01:38:26.543938+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T01:40:43.989907+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:38.010792+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:42.859757+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:15.204879+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:20.375749+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:31.836478+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:35.420537+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:59.756622+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:54:01.877271+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      }
+    ],
+    "overall_sentiment": -1.0,
+    "key_entities": {
+      "shared folders": 19
+    },
+    "summary_text": "Customer has had 22 interaction(s) via whatsapp. Overall sentiment is negative (engagement: low). Has 1 open issue(s) requiring attention."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "whatsapp"
+    ],
+    "tone_preference": "casual",
+    "engagement_level": "low",
+    "common_concerns": [
+      "general_inquiry",
+      "bug_report",
+      "shared folders"
+    ],
+    "communication_style": "supportive",
+    "channels_used": {
+      "whatsapp": 22
+    }
+  }
+}

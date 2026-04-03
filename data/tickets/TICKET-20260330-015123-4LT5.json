@@ -1,0 +1,38 @@
+{
+  "id": "TICKET-20260330-015123-4LT5",
+  "customer_id": "cust-repeat-002",
+  "channel": "whatsapp",
+  "priority": "P4",
+  "category": "support/general",
+  "status": "open",
+  "message": {
+    "customer_id": "cust-repeat-002",
+    "channel": "whatsapp",
+    "body": "Hey my files are not syncing, what do I do?"
+  },
+  "analysis": {
+    "intent": "general_inquiry",
+    "sentiment": 0.0,
+    "sentiment_label": "neutral",
+    "urgency": "low",
+    "confidence": 0.3,
+    "entities": [],
+    "language": "en",
+    "channel_flags": {
+      "is_short_message": true,
+      "message_length": 43
+    }
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-03-30T01:51:23.193931+00:00",
+  "updated_at": "2026-03-30T01:51:23.193931+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-03-30T01:51:23.194274+00:00",
+      "actor": "ai",
+      "details": "Auto-created from whatsapp message"
+    }
+  ]
+}

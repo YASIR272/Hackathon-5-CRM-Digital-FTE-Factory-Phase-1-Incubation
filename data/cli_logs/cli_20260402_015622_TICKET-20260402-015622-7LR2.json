@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "response_text": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015622-7LR2",
+  "ticket_id": "TICKET-20260402-015622-7LR2",
+  "channel": "whatsapp",
+  "customer_id": "cust-005",
+  "escalation_decision": true,
+  "escalation_reason": "low_confidence",
+  "routing_team": "general_support",
+  "response_type": "escalation_acknowledgment",
+  "outcome": "escalated",
+  "stages": {
+    "analyze_message": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "create_ticket": {
+      "status": "success",
+      "duration_ms": 28
+    },
+    "get_history": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "search_kb": {
+      "status": "success",
+      "duration_ms": 6
+    },
+    "decide_escalation": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "generate_response": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "update_memory": {
+      "status": "success",
+      "duration_ms": 4
+    },
+    "log_interaction": {
+      "status": "success",
+      "duration_ms": 73
+    }
+  },
+  "total_duration_ms": 132,
+  "memory_updated": true,
+  "log_id": "LOG-20260402-015622-asc",
+  "pipeline_version": "incubation-1.0",
+  "errors": [],
+  "timestamp": "2026-04-02T01:56:22.152042+00:00"
+}

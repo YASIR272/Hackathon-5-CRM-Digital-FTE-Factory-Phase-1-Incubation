@@ -1,0 +1,45 @@
+{
+  "id": "TICKET-20260330-224450-GD9K",
+  "customer_id": "cust-escalation-test",
+  "channel": "email",
+  "priority": "P4",
+  "category": "support/general",
+  "status": "open",
+  "message": {
+    "customer_id": "cust-escalation-test",
+    "channel": "email",
+    "body": "I want to speak to a real person, not a bot"
+  },
+  "analysis": {
+    "intent": "general_inquiry",
+    "sentiment": 0.0,
+    "sentiment_label": "neutral",
+    "urgency": "low",
+    "confidence": 0.3,
+    "entities": [],
+    "language": "en",
+    "channel_flags": {
+      "has_thread": false,
+      "has_attachments": false,
+      "has_subject": false
+    },
+    "message_keywords": [
+      "speak",
+      "real",
+      "person",
+      "bot"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-03-30T22:44:50.604292+00:00",
+  "updated_at": "2026-03-30T22:44:50.604292+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-03-30T22:44:50.604639+00:00",
+      "actor": "ai",
+      "details": "Auto-created from email message"
+    }
+  ]
+}

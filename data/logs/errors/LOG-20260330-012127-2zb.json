@@ -1,0 +1,10 @@
+{
+  "log_id": "LOG-20260330-012127-2zb",
+  "date": "2026-03-30",
+  "timestamp": "2026-03-30T01:21:27.848186+00:00",
+  "customer_id": "cust-new-001",
+  "ticket_id": "",
+  "outcome": "failed",
+  "status": "failed",
+  "channel": "web_form"
+}

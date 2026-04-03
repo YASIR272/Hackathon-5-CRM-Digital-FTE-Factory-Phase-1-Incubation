@@ -1,0 +1,138 @@
+{
+  "customer_id": "cust-conf-004",
+  "created_at": "2026-03-30T22:29:44.300795+00:00",
+  "last_updated": "2026-04-02T01:54:02.614095+00:00",
+  "interaction_count": 4,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-03-30T22:29:44.300831+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260330-222944-4BPU",
+      "inbound_message": "Something is broken with the sync feature. Files aren't syncing between my devices. I've tried restarting the app but it still doesn't work.",
+      "outbound_response": "Hi Customer! 👋\n\nCloudSync requires an active → Look for the CloudSync icon → CloudSync provides automatic two-way file synchronization... → The same file was edited on two or more\n\nLet me know if you need anything else!\n#TICKET-20260330-222944-4BPU",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T01:38:27.249712+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-013827-UK18",
+      "inbound_message": "Something is broken with the sync feature. Files aren't syncing between my devices. I've tried restarting the app but it still doesn't work.",
+      "outbound_response": "Hi Customer! 👋\n\nCloudSync requires an active → Look for the CloudSync icon → CloudSync provides automatic two-way file synchronization... → The same file was edited on two or more\n\nLet me know if you need anything else!\n#TICKET-20260401-013827-UK18",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T01:40:44.808132+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-014044-XXTN",
+      "inbound_message": "Something is broken with the sync feature. Files aren't syncing between my devices. I've tried restarting the app but it still doesn't work.",
+      "outbound_response": "Hi Customer! 👋\n\nCloudSync requires an active → Look for the CloudSync icon → CloudSync provides automatic two-way file synchronization... → The same file was edited on two or more\n\nLet me know if you need anything else!\n#TICKET-20260401-014044-XXTN",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:54:02.614095+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015402-DUEA",
+      "inbound_message": "Something is broken with the sync feature. Files aren't syncing between my devices. I've tried restarting the app but it still doesn't work.",
+      "outbound_response": "Hi Customer! 👋\n\nCloudSync requires an active → Look for the CloudSync icon → CloudSync provides automatic two-way file synchronization... → The same file was edited on two or more\n\nLet me know if you need anything else!\n#TICKET-20260402-015402-DUEA",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "full_resolution",
+      "resolved": true
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "bug_report"
+    ],
+    "open_issues": [
+      {
+        "issue": "bug_report: Something is broken with the sync feature. Files aren't syncing between my devic",
+        "channel": "whatsapp",
+        "ticket_id": "TICKET-20260402-015402-DUEA",
+        "created_at": "2026-04-02T01:54:02.614095+00:00"
+      }
+    ],
+    "resolved_issues": [
+      {
+        "issue": "bug_report: Something is broken with the sync feature. Files aren't syncing between my devic",
+        "resolved_at": "2026-04-01T01:38:27.249712+00:00"
+      },
+      {
+        "issue": "bug_report: Something is broken with the sync feature. Files aren't syncing between my devic",
+        "resolved_at": "2026-04-01T01:40:44.808132+00:00"
+      },
+      {
+        "issue": "bug_report: Something is broken with the sync feature. Files aren't syncing between my devic",
+        "resolved_at": "2026-04-02T01:54:02.614095+00:00"
+      }
+    ],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-03-30T22:29:44.300831+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T01:38:27.249712+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T01:40:44.808132+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:54:02.614095+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      }
+    ],
+    "overall_sentiment": -1.0,
+    "key_entities": {},
+    "summary_text": "Customer has had 4 interaction(s) via whatsapp. Overall sentiment is negative (engagement: low). Has 1 open issue(s) requiring attention."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "whatsapp"
+    ],
+    "tone_preference": "casual",
+    "engagement_level": "low",
+    "common_concerns": [
+      "bug_report"
+    ],
+    "communication_style": "supportive",
+    "channels_used": {
+      "whatsapp": 4
+    }
+  }
+}

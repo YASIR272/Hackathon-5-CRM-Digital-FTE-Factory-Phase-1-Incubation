@@ -1,0 +1,289 @@
+{
+  "customer_id": "cust-008",
+  "created_at": "2026-03-30T22:20:55.572947+00:00",
+  "last_updated": "2026-04-02T01:54:01.452480+00:00",
+  "interaction_count": 19,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-04-01T01:38:26.130352+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-013826-SI6I",
+      "inbound_message": "Hey, can you check the status of my last order? I uploaded some files yesterday but they still show as pending.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-013826-SI6I",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T01:40:43.434674+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-014043-DV6E",
+      "inbound_message": "Hey, can you check the status of my last order? I uploaded some files yesterday but they still show as pending.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-014043-DV6E",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:25:37.276515+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022537-B8JP",
+      "inbound_message": "Hey, can you check the status of my last order? I uploaded some files yesterday but they still show as pending.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-022537-B8JP",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:25:41.955615+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022541-M5MI",
+      "inbound_message": "Hey, can you check the status of my last order? I uploaded some files yesterday but they still show as pending.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-022541-M5MI",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:26:14.297981+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022614-I562",
+      "inbound_message": "Hey, can you check the status of my last order? I uploaded some files yesterday but they still show as pending.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-022614-I562",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:26:19.417666+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022619-R301",
+      "inbound_message": "Hey, can you check the status of my last order? I uploaded some files yesterday but they still show as pending.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-022619-R301",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:31.256895+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015331-A632",
+      "inbound_message": "Hey, can you check the status of my last order? I uploaded some files yesterday but they still show as pending.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015331-A632",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:34.749439+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015334-M23N",
+      "inbound_message": "Hey, can you check the status of my last order? I uploaded some files yesterday but they still show as pending.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015334-M23N",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:58.744293+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015358-C9IJ",
+      "inbound_message": "Hey, can you check the status of my last order? I uploaded some files yesterday but they still show as pending.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015358-C9IJ",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:54:01.452480+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015401-QJLI",
+      "inbound_message": "Hey, can you check the status of my last order? I uploaded some files yesterday but they still show as pending.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015401-QJLI",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "general_inquiry"
+    ],
+    "open_issues": [],
+    "resolved_issues": [],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-03-30T22:20:55.572982+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:22:51.492861+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:23:39.434310+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:29:43.317783+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:47.033778+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:49.154181+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:45:58.173511+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:00.431782+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T01:05:28.942489+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T01:38:26.130352+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T01:40:43.434674+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:37.276515+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:41.955615+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:14.297981+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:19.417666+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:31.256895+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:34.749439+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:58.744293+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:54:01.452480+00:00",
+        "sentiment_score": 0.0,
+        "channel": "whatsapp"
+      }
+    ],
+    "overall_sentiment": 0.0,
+    "key_entities": {},
+    "summary_text": "Customer has had 19 interaction(s) via whatsapp. Overall sentiment is neutral (engagement: medium)."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "whatsapp"
+    ],
+    "tone_preference": "casual",
+    "engagement_level": "medium",
+    "common_concerns": [
+      "general_inquiry"
+    ],
+    "communication_style": "neutral",
+    "channels_used": {
+      "whatsapp": 19
+    }
+  }
+}

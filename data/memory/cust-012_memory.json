@@ -1,0 +1,335 @@
+{
+  "customer_id": "cust-012",
+  "created_at": "2026-03-30T22:20:55.772579+00:00",
+  "last_updated": "2026-04-02T01:54:01.570367+00:00",
+  "interaction_count": 25,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-04-01T02:26:14.661585+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022614-NL3F",
+      "inbound_message": "I just saw a charge of $149.99 on my credit card from CloudSync but I never authorized this payment. I was on the $9.99 plan. This is clearly an error and I want it reversed immediately.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-022614-NL3F",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:26:16.919607+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022616-9GD6",
+      "inbound_message": "I just saw a charge of $149.99 on my credit card from CloudSync but I never authorized this payment. I was on the $9.99 plan. This is clearly an error and I want it reversed immediately.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-022616-9GD6",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:26:19.824152+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022619-765L",
+      "inbound_message": "I just saw a charge of $149.99 on my credit card from CloudSync but I never authorized this payment. I was on the $9.99 plan. This is clearly an error and I want it reversed immediately.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-022619-765L",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:26:21.666099+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022621-8HIS",
+      "inbound_message": "I just saw a charge of $149.99 on my credit card from CloudSync but I never authorized this payment. I was on the $9.99 plan. This is clearly an error and I want it reversed immediately.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-022621-8HIS",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:31.455512+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015331-F2FM",
+      "inbound_message": "I just saw a charge of $149.99 on my credit card from CloudSync but I never authorized this payment. I was on the $9.99 plan. This is clearly an error and I want it reversed immediately.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015331-F2FM",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:33.104109+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015333-9XLA",
+      "inbound_message": "I just saw a charge of $149.99 on my credit card from CloudSync but I never authorized this payment. I was on the $9.99 plan. This is clearly an error and I want it reversed immediately.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015333-9XLA",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:34.993078+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015334-W7ZB",
+      "inbound_message": "I just saw a charge of $149.99 on my credit card from CloudSync but I never authorized this payment. I was on the $9.99 plan. This is clearly an error and I want it reversed immediately.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015334-W7ZB",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:36.378170+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015336-VZ51",
+      "inbound_message": "I just saw a charge of $149.99 on my credit card from CloudSync but I never authorized this payment. I was on the $9.99 plan. This is clearly an error and I want it reversed immediately.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015336-VZ51",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:58.999182+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015358-Z380",
+      "inbound_message": "I just saw a charge of $149.99 on my credit card from CloudSync but I never authorized this payment. I was on the $9.99 plan. This is clearly an error and I want it reversed immediately.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015358-Z380",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:54:01.570367+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015401-ZKUT",
+      "inbound_message": "I just saw a charge of $149.99 on my credit card from CloudSync but I never authorized this payment. I was on the $9.99 plan. This is clearly an error and I want it reversed immediately.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015401-ZKUT",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "billing",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "billing_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "billing",
+      "cloudsync"
+    ],
+    "open_issues": [
+      {
+        "issue": "billing_inquiry: I just saw a charge of $149.99 on my credit card from CloudSync but I never auth",
+        "channel": "whatsapp",
+        "ticket_id": "TICKET-20260330-222055-YZ8I",
+        "created_at": "2026-03-30T22:20:55.772602+00:00"
+      }
+    ],
+    "resolved_issues": [],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-03-30T22:44:49.400983+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:45:58.445751+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:00.696893+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T01:05:29.224487+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T01:38:26.242626+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T01:40:43.642089+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:37.536065+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:39.983110+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:42.304859+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:44.138878+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:14.661585+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:16.919607+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:19.824152+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:21.666099+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:31.455512+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:33.104109+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:34.993078+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:36.378170+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:58.999182+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:54:01.570367+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      }
+    ],
+    "overall_sentiment": -1.0,
+    "key_entities": {
+      "cloudsync": 25
+    },
+    "summary_text": "Customer has had 25 interaction(s) via whatsapp. Overall sentiment is negative (engagement: low). Has 1 open issue(s) requiring attention."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "whatsapp"
+    ],
+    "tone_preference": "casual",
+    "engagement_level": "low",
+    "common_concerns": [
+      "billing",
+      "cloudsync"
+    ],
+    "communication_style": "supportive",
+    "channels_used": {
+      "whatsapp": 25
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "TICKET-20260330-015123-MZY9",
+  "customer_id": "cust-topic-test",
+  "channel": "email",
+  "priority": "P3",
+  "category": "support/bug",
+  "status": "open",
+  "message": {
+    "customer_id": "cust-topic-test",
+    "channel": "email",
+    "body": "The desktop app keeps crashing when I try to sync files."
+  },
+  "analysis": {
+    "intent": "bug_report",
+    "sentiment": -1.0,
+    "sentiment_label": "negative",
+    "urgency": "medium",
+    "confidence": 0.38,
+    "entities": [
+      "desktop app"
+    ],
+    "language": "en",
+    "channel_flags": {
+      "has_thread": false,
+      "has_attachments": false,
+      "has_subject": false
+    }
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-03-30T01:51:23.669190+00:00",
+  "updated_at": "2026-03-30T01:51:23.669190+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-03-30T01:51:23.669477+00:00",
+      "actor": "ai",
+      "details": "Auto-created from email message"
+    }
+  ]
+}

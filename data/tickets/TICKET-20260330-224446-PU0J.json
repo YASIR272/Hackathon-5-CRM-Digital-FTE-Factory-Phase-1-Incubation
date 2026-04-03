@@ -1,0 +1,56 @@
+{
+  "id": "TICKET-20260330-224446-PU0J",
+  "customer_id": "cust-003",
+  "channel": "email",
+  "priority": "P3",
+  "category": "product/feature",
+  "status": "open",
+  "message": {
+    "channel": "email",
+    "customer_id": "cust-003",
+    "subject": "Feature suggestion: dark mode",
+    "body": "Hi team,\n\nI've been a CloudSync user for about two years and I love the product. One thing I'd really appreciate is a dark mode option for the desktop app. I often work late at night and the bright interface can be hard on my eyes.\n\nWould it be possible to add this in a future update?\n\nBest,\nLisa Park",
+    "timestamp": "2026-03-27T11:00:00Z"
+  },
+  "analysis": {
+    "intent": "feature_request",
+    "sentiment": 2.0,
+    "sentiment_label": "very_positive",
+    "urgency": "medium",
+    "confidence": 0.61,
+    "entities": [
+      "cloudsync",
+      "desktop app"
+    ],
+    "language": "en",
+    "channel_flags": {
+      "has_thread": false,
+      "has_attachments": false,
+      "has_subject": true
+    },
+    "message_keywords": [
+      "team",
+      "ve",
+      "cloudsync",
+      "user",
+      "two",
+      "years",
+      "love",
+      "product",
+      "one",
+      "thing"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-03-30T22:44:46.022969+00:00",
+  "updated_at": "2026-03-30T22:44:46.022969+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-03-30T22:44:46.023314+00:00",
+      "actor": "ai",
+      "details": "Auto-created from email message"
+    }
+  ]
+}

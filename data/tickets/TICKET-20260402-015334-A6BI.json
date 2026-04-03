@@ -1,0 +1,57 @@
+{
+  "id": "TICKET-20260402-015334-A6BI",
+  "customer_id": "cust-004",
+  "channel": "email",
+  "priority": "P3",
+  "category": "support/bug",
+  "status": "open",
+  "message": {
+    "channel": "email",
+    "customer_id": "cust-004",
+    "subject": "Sync errors on multiple devices",
+    "body": "Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Files that I update on one device don't appear on the other for hours, and sometimes I get 'conflict detected' errors. This has been happening for about three days now.\n\nI'm running CloudSync version 4.2.1 on Windows 11 and version 4.1.8 on my iPad. My internet connection is stable.\n\nPlease advise,\nDavid Kim",
+    "timestamp": "2026-03-27T12:45:00Z"
+  },
+  "analysis": {
+    "intent": "bug_report",
+    "sentiment": -1.0,
+    "sentiment_label": "negative",
+    "urgency": "medium",
+    "confidence": 0.8,
+    "entities": [
+      "cloudsync",
+      "error:ors",
+      "error:ors"
+    ],
+    "language": "en",
+    "channel_flags": {
+      "has_thread": false,
+      "has_attachments": false,
+      "has_subject": true
+    },
+    "message_keywords": [
+      "experiencing",
+      "persistent",
+      "sync",
+      "errors",
+      "across",
+      "laptop",
+      "tablet",
+      "files",
+      "update",
+      "one"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-04-02T01:53:34.040095+00:00",
+  "updated_at": "2026-04-02T01:53:34.040095+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-04-02T01:53:34.040420+00:00",
+      "actor": "ai",
+      "details": "Auto-created from email message"
+    }
+  ]
+}

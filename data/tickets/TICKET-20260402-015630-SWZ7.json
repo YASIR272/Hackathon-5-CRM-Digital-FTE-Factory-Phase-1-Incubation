@@ -1,0 +1,43 @@
+{
+  "id": "TICKET-20260402-015630-SWZ7",
+  "customer_id": "shawn-test",
+  "channel": "whatsapp",
+  "priority": "P3",
+  "category": "support/bug",
+  "status": "open",
+  "message": {
+    "customer_id": "shawn-test",
+    "channel": "whatsapp",
+    "body": "Still having the same sync problem"
+  },
+  "analysis": {
+    "intent": "bug_report",
+    "sentiment": -1.0,
+    "sentiment_label": "negative",
+    "urgency": "medium",
+    "confidence": 0.56,
+    "entities": [],
+    "language": "en",
+    "channel_flags": {
+      "is_short_message": true,
+      "message_length": 34
+    },
+    "message_keywords": [
+      "having",
+      "sync",
+      "problem"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-04-02T01:56:30.995789+00:00",
+  "updated_at": "2026-04-02T01:56:30.995789+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-04-02T01:56:30.996397+00:00",
+      "actor": "ai",
+      "details": "Auto-created from whatsapp message"
+    }
+  ]
+}

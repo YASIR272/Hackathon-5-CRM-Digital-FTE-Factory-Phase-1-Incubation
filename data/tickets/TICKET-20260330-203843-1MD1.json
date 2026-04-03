@@ -1,0 +1,56 @@
+{
+  "id": "TICKET-20260330-203843-1MD1",
+  "customer_id": "cust-002",
+  "channel": "email",
+  "priority": "P3",
+  "category": "billing/inquiry",
+  "status": "open",
+  "message": {
+    "channel": "email",
+    "customer_id": "cust-002",
+    "subject": "Question about my invoice",
+    "body": "Hello CloudSync Support,\n\nI recently received my monthly invoice and noticed that the amount is different from what I expected. I'm on the Business plan and was wondering if there were any changes to the pricing structure. Could you also tell me how to download previous invoices from my account?\n\nThanks for your help,\nMark Thompson",
+    "timestamp": "2026-03-27T10:30:00Z"
+  },
+  "analysis": {
+    "intent": "billing_inquiry",
+    "sentiment": 2.0,
+    "sentiment_label": "very_positive",
+    "urgency": "medium",
+    "confidence": 0.5,
+    "entities": [
+      "cloudsync",
+      "business"
+    ],
+    "language": "en",
+    "channel_flags": {
+      "has_thread": false,
+      "has_attachments": false,
+      "has_subject": true
+    },
+    "message_keywords": [
+      "cloudsync",
+      "support",
+      "recently",
+      "received",
+      "monthly",
+      "invoice",
+      "noticed",
+      "amount",
+      "different",
+      "expected"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-03-30T20:38:43.190846+00:00",
+  "updated_at": "2026-03-30T20:38:43.190846+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-03-30T20:38:43.191211+00:00",
+      "actor": "ai",
+      "details": "Auto-created from email message"
+    }
+  ]
+}

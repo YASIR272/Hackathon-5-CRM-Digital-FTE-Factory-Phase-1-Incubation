@@ -1,0 +1,47 @@
+{
+  "id": "TICKET-20260330-224451-ZX23",
+  "customer_id": "cust-acceptance-memory-test",
+  "channel": "web_form",
+  "priority": "P3",
+  "category": "support/bug",
+  "status": "open",
+  "message": {
+    "customer_id": "cust-acceptance-memory-test",
+    "channel": "web_form",
+    "body": "Testing via web_form - sync issue with my files"
+  },
+  "analysis": {
+    "intent": "bug_report",
+    "sentiment": 0.0,
+    "sentiment_label": "neutral",
+    "urgency": "medium",
+    "confidence": 0.56,
+    "entities": [],
+    "language": "en",
+    "channel_flags": {
+      "has_subject": false,
+      "has_metadata": false
+    },
+    "message_keywords": [
+      "testing",
+      "via",
+      "web",
+      "form",
+      "sync",
+      "issue",
+      "files"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-03-30T22:44:51.116240+00:00",
+  "updated_at": "2026-03-30T22:44:51.116240+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-03-30T22:44:51.116596+00:00",
+      "actor": "ai",
+      "details": "Auto-created from web_form message"
+    }
+  ]
+}

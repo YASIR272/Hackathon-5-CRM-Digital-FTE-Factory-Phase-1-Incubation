@@ -1,0 +1,39 @@
+{
+  "id": "TICKET-20260330-014123-1KS3",
+  "customer_id": "cust-repeat-001",
+  "channel": "email",
+  "priority": "P2",
+  "category": "retention/cancellation",
+  "status": "open",
+  "message": {
+    "customer_id": "cust-repeat-001",
+    "channel": "email",
+    "body": "I want to cancel my subscription immediately. This service is terrible."
+  },
+  "analysis": {
+    "intent": "cancellation",
+    "sentiment": -1.0,
+    "sentiment_label": "negative",
+    "urgency": "high",
+    "confidence": 0.38,
+    "entities": [],
+    "language": "en",
+    "channel_flags": {
+      "has_thread": false,
+      "has_attachments": false,
+      "has_subject": false
+    }
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-03-30T01:41:23.585670+00:00",
+  "updated_at": "2026-03-30T01:41:23.585670+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-03-30T01:41:23.585982+00:00",
+      "actor": "ai",
+      "details": "Auto-created from email message"
+    }
+  ]
+}

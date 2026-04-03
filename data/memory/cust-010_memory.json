@@ -1,0 +1,333 @@
+{
+  "customer_id": "cust-010",
+  "created_at": "2026-03-30T22:20:55.675510+00:00",
+  "last_updated": "2026-04-02T01:53:58.864793+00:00",
+  "interaction_count": 15,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-03-30T22:45:58.316372+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260330-224558-MHOV",
+      "inbound_message": "This is absolutely terrible service!! I've been trying to get help for a week and nobody has responded to my emails. Your product keeps crashing and I'm losing important files. This is unacceptable and I'm fed up.",
+      "outbound_response": "Hi Customer! 👋\n\nMake sure Caps Lock is off and try again. → After 5 consecutive failed login attempts, → **Two-factor authentication... → **Check your spam/junk folder** — email filters sometimes\n\nLet me know if you need anything else!\n#TICKET-20260330-224558-MHOV",
+      "sentiment_score": -2.0,
+      "topics_discussed": [
+        "complaint"
+      ],
+      "entities": [],
+      "intent": "complaint",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-03-30T22:46:00.557706+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260330-224600-LEWJ",
+      "inbound_message": "This is absolutely terrible service!! I've been trying to get help for a week and nobody has responded to my emails. Your product keeps crashing and I'm losing important files. This is unacceptable and I'm fed up.",
+      "outbound_response": "Hi Customer! 👋\n\nMake sure Caps Lock is off and try again. → After 5 consecutive failed login attempts, → **Two-factor authentication... → **Check your spam/junk folder** — email filters sometimes\n\nLet me know if you need anything else!\n#TICKET-20260330-224600-LEWJ",
+      "sentiment_score": -2.0,
+      "topics_discussed": [
+        "complaint"
+      ],
+      "entities": [],
+      "intent": "complaint",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T01:05:29.077694+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-010529-CEA3",
+      "inbound_message": "This is absolutely terrible service!! I've been trying to get help for a week and nobody has responded to my emails. Your product keeps crashing and I'm losing important files. This is unacceptable and I'm fed up.",
+      "outbound_response": "Hi Customer! 👋\n\nMake sure Caps Lock is off and try again. → After 5 consecutive failed login attempts, → **Two-factor authentication... → **Check your spam/junk folder** — email filters sometimes\n\nLet me know if you need anything else!\n#TICKET-20260401-010529-CEA3",
+      "sentiment_score": -2.0,
+      "topics_discussed": [
+        "complaint"
+      ],
+      "entities": [],
+      "intent": "complaint",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:25:37.408134+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022537-KTOX",
+      "inbound_message": "This is absolutely terrible service!! I've been trying to get help for a week and nobody has responded to my emails. Your product keeps crashing and I'm losing important files. This is unacceptable and I'm fed up.",
+      "outbound_response": "Hi Customer! 👋\n\nMake sure Caps Lock is off and try again. → After 5 consecutive failed login attempts, → **Two-factor authentication... → **Check your spam/junk folder** — email filters sometimes\n\nLet me know if you need anything else!\n#TICKET-20260401-022537-KTOX",
+      "sentiment_score": -2.0,
+      "topics_discussed": [
+        "complaint"
+      ],
+      "entities": [],
+      "intent": "complaint",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:25:42.107769+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022542-71AP",
+      "inbound_message": "This is absolutely terrible service!! I've been trying to get help for a week and nobody has responded to my emails. Your product keeps crashing and I'm losing important files. This is unacceptable and I'm fed up.",
+      "outbound_response": "Hi Customer! 👋\n\nMake sure Caps Lock is off and try again. → After 5 consecutive failed login attempts, → **Two-factor authentication... → **Check your spam/junk folder** — email filters sometimes\n\nLet me know if you need anything else!\n#TICKET-20260401-022542-71AP",
+      "sentiment_score": -2.0,
+      "topics_discussed": [
+        "complaint"
+      ],
+      "entities": [],
+      "intent": "complaint",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:26:14.506363+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022614-YQ5M",
+      "inbound_message": "This is absolutely terrible service!! I've been trying to get help for a week and nobody has responded to my emails. Your product keeps crashing and I'm losing important files. This is unacceptable and I'm fed up.",
+      "outbound_response": "Hi Customer! 👋\n\nMake sure Caps Lock is off and try again. → After 5 consecutive failed login attempts, → **Two-factor authentication... → **Check your spam/junk folder** — email filters sometimes\n\nLet me know if you need anything else!\n#TICKET-20260401-022614-YQ5M",
+      "sentiment_score": -2.0,
+      "topics_discussed": [
+        "complaint"
+      ],
+      "entities": [],
+      "intent": "complaint",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:26:19.641496+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022619-17I8",
+      "inbound_message": "This is absolutely terrible service!! I've been trying to get help for a week and nobody has responded to my emails. Your product keeps crashing and I'm losing important files. This is unacceptable and I'm fed up.",
+      "outbound_response": "Hi Customer! 👋\n\nMake sure Caps Lock is off and try again. → After 5 consecutive failed login attempts, → **Two-factor authentication... → **Check your spam/junk folder** — email filters sometimes\n\nLet me know if you need anything else!\n#TICKET-20260401-022619-17I8",
+      "sentiment_score": -2.0,
+      "topics_discussed": [
+        "complaint"
+      ],
+      "entities": [],
+      "intent": "complaint",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:53:31.355080+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015331-1RRA",
+      "inbound_message": "This is absolutely terrible service!! I've been trying to get help for a week and nobody has responded to my emails. Your product keeps crashing and I'm losing important files. This is unacceptable and I'm fed up.",
+      "outbound_response": "Hi Customer! 👋\n\nMake sure Caps Lock is off and try again. → After 5 consecutive failed login attempts, → **Two-factor authentication... → **Check your spam/junk folder** — email filters sometimes\n\nLet me know if you need anything else!\n#TICKET-20260402-015331-1RRA",
+      "sentiment_score": -2.0,
+      "topics_discussed": [
+        "complaint"
+      ],
+      "entities": [],
+      "intent": "complaint",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:53:34.854024+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015334-VHP6",
+      "inbound_message": "This is absolutely terrible service!! I've been trying to get help for a week and nobody has responded to my emails. Your product keeps crashing and I'm losing important files. This is unacceptable and I'm fed up.",
+      "outbound_response": "Hi Customer! 👋\n\nMake sure Caps Lock is off and try again. → After 5 consecutive failed login attempts, → **Two-factor authentication... → **Check your spam/junk folder** — email filters sometimes\n\nLet me know if you need anything else!\n#TICKET-20260402-015334-VHP6",
+      "sentiment_score": -2.0,
+      "topics_discussed": [
+        "complaint"
+      ],
+      "entities": [],
+      "intent": "complaint",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:53:58.864793+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015358-E5EF",
+      "inbound_message": "This is absolutely terrible service!! I've been trying to get help for a week and nobody has responded to my emails. Your product keeps crashing and I'm losing important files. This is unacceptable and I'm fed up.",
+      "outbound_response": "Hi Customer! 👋\n\nMake sure Caps Lock is off and try again. → After 5 consecutive failed login attempts, → **Two-factor authentication... → **Check your spam/junk folder** — email filters sometimes\n\nLet me know if you need anything else!\n#TICKET-20260402-015358-E5EF",
+      "sentiment_score": -2.0,
+      "topics_discussed": [
+        "complaint"
+      ],
+      "entities": [],
+      "intent": "complaint",
+      "response_type": "full_resolution",
+      "resolved": true
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "complaint"
+    ],
+    "open_issues": [
+      {
+        "issue": "complaint: This is absolutely terrible service!! I've been trying to get help for a week an",
+        "channel": "whatsapp",
+        "ticket_id": "TICKET-20260402-015358-E5EF",
+        "created_at": "2026-04-02T01:53:58.864793+00:00"
+      }
+    ],
+    "resolved_issues": [
+      {
+        "issue": "complaint: This is absolutely terrible service!! I've been trying to get help for a week an",
+        "resolved_at": "2026-03-30T22:22:51.682850+00:00"
+      },
+      {
+        "issue": "complaint: This is absolutely terrible service!! I've been trying to get help for a week an",
+        "resolved_at": "2026-03-30T22:23:39.563784+00:00"
+      },
+      {
+        "issue": "complaint: This is absolutely terrible service!! I've been trying to get help for a week an",
+        "resolved_at": "2026-03-30T22:44:47.156710+00:00"
+      },
+      {
+        "issue": "complaint: This is absolutely terrible service!! I've been trying to get help for a week an",
+        "resolved_at": "2026-03-30T22:44:49.272954+00:00"
+      },
+      {
+        "issue": "complaint: This is absolutely terrible service!! I've been trying to get help for a week an",
+        "resolved_at": "2026-03-30T22:45:58.316372+00:00"
+      },
+      {
+        "issue": "complaint: This is absolutely terrible service!! I've been trying to get help for a week an",
+        "resolved_at": "2026-03-30T22:46:00.557706+00:00"
+      },
+      {
+        "issue": "complaint: This is absolutely terrible service!! I've been trying to get help for a week an",
+        "resolved_at": "2026-04-01T01:05:29.077694+00:00"
+      },
+      {
+        "issue": "complaint: This is absolutely terrible service!! I've been trying to get help for a week an",
+        "resolved_at": "2026-04-01T02:25:37.408134+00:00"
+      },
+      {
+        "issue": "complaint: This is absolutely terrible service!! I've been trying to get help for a week an",
+        "resolved_at": "2026-04-01T02:25:42.107769+00:00"
+      },
+      {
+        "issue": "complaint: This is absolutely terrible service!! I've been trying to get help for a week an",
+        "resolved_at": "2026-04-01T02:26:14.506363+00:00"
+      },
+      {
+        "issue": "complaint: This is absolutely terrible service!! I've been trying to get help for a week an",
+        "resolved_at": "2026-04-01T02:26:19.641496+00:00"
+      },
+      {
+        "issue": "complaint: This is absolutely terrible service!! I've been trying to get help for a week an",
+        "resolved_at": "2026-04-02T01:53:31.355080+00:00"
+      },
+      {
+        "issue": "complaint: This is absolutely terrible service!! I've been trying to get help for a week an",
+        "resolved_at": "2026-04-02T01:53:34.854024+00:00"
+      },
+      {
+        "issue": "complaint: This is absolutely terrible service!! I've been trying to get help for a week an",
+        "resolved_at": "2026-04-02T01:53:58.864793+00:00"
+      }
+    ],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-03-30T22:20:55.675531+00:00",
+        "sentiment_score": -2.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:22:51.682850+00:00",
+        "sentiment_score": -2.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:23:39.563784+00:00",
+        "sentiment_score": -2.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:47.156710+00:00",
+        "sentiment_score": -2.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:49.272954+00:00",
+        "sentiment_score": -2.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:45:58.316372+00:00",
+        "sentiment_score": -2.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:00.557706+00:00",
+        "sentiment_score": -2.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T01:05:29.077694+00:00",
+        "sentiment_score": -2.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:37.408134+00:00",
+        "sentiment_score": -2.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:42.107769+00:00",
+        "sentiment_score": -2.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:14.506363+00:00",
+        "sentiment_score": -2.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:19.641496+00:00",
+        "sentiment_score": -2.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:31.355080+00:00",
+        "sentiment_score": -2.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:34.854024+00:00",
+        "sentiment_score": -2.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:58.864793+00:00",
+        "sentiment_score": -2.0,
+        "channel": "whatsapp"
+      }
+    ],
+    "overall_sentiment": -2.0,
+    "key_entities": {},
+    "summary_text": "Customer has had 15 interaction(s) via whatsapp. Overall sentiment is negative (engagement: low). Has 1 open issue(s) requiring attention."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "whatsapp"
+    ],
+    "tone_preference": "casual",
+    "engagement_level": "low",
+    "common_concerns": [
+      "complaint"
+    ],
+    "communication_style": "supportive",
+    "channels_used": {
+      "whatsapp": 15
+    }
+  }
+}

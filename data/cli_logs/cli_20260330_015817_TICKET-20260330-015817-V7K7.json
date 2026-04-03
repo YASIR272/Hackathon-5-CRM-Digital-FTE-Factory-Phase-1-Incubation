@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "response_text": "Dear Sarah Mitchell,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Retention team will be in touch with you shortly.\n\nReference: TICKET-20260330-015817-V7K7\n\nBest regards,\nCloudSync Support",
+  "ticket_id": "TICKET-20260330-015817-V7K7",
+  "channel": "email",
+  "customer_id": "cust-repeat-001",
+  "escalation_decision": true,
+  "escalation_reason": "Customer requested cancellation",
+  "routing_team": "retention",
+  "response_type": "escalation_acknowledgment",
+  "outcome": "escalated",
+  "stages": {
+    "analyze_message": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "create_ticket": {
+      "status": "success",
+      "duration_ms": 1
+    },
+    "get_history": {
+      "status": "success",
+      "duration_ms": 27
+    },
+    "search_kb": {
+      "status": "success",
+      "duration_ms": 3
+    },
+    "decide_escalation": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "generate_response": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "update_memory": {
+      "status": "success",
+      "duration_ms": 1
+    },
+    "log_interaction": {
+      "status": "success",
+      "duration_ms": 34
+    }
+  },
+  "total_duration_ms": 82,
+  "memory_updated": true,
+  "log_id": "LOG-20260330-015817-959",
+  "pipeline_version": "incubation-1.0",
+  "errors": [],
+  "timestamp": "2026-03-30T01:58:17.270725+00:00"
+}

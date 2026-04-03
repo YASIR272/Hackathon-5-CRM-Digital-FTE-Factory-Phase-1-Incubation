@@ -1,0 +1,52 @@
+{
+  "id": "TICKET-20260402-015400-H06M",
+  "customer_id": "cust-repeat-001",
+  "channel": "web_form",
+  "priority": "P3",
+  "category": "support/bug",
+  "status": "open",
+  "message": {
+    "channel": "web_form",
+    "customer_id": "cust-repeat-001",
+    "subject": "Following up on my sync issue — third attempt",
+    "body": "This is the third time I'm reaching out about the same sync problem. I originally emailed about this, then tried WhatsApp, and now I'm using your web form. My files STILL aren't syncing and I'm running out of patience. My customer ID is cust-repeat-001 and my open ticket is TICKET-20260326-143200-M9P2. I need someone to actually look at this.",
+    "timestamp": "2026-03-27T16:00:00Z"
+  },
+  "analysis": {
+    "intent": "bug_report",
+    "sentiment": -1.0,
+    "sentiment_label": "negative",
+    "urgency": "medium",
+    "confidence": 0.61,
+    "entities": [],
+    "language": "en",
+    "channel_flags": {
+      "has_subject": true,
+      "has_metadata": false
+    },
+    "message_keywords": [
+      "third",
+      "time",
+      "reaching",
+      "out",
+      "sync",
+      "problem",
+      "originally",
+      "emailed",
+      "tried",
+      "whatsapp"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-04-02T01:54:00.209297+00:00",
+  "updated_at": "2026-04-02T01:54:00.209297+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-04-02T01:54:00.209657+00:00",
+      "actor": "ai",
+      "details": "Auto-created from web_form message"
+    }
+  ]
+}

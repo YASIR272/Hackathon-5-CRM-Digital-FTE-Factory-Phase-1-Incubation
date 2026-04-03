@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "response_text": "Hello Customer,\n\nYour ticket: TICKET-20260402-015649-1ROY\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our Technical team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+  "ticket_id": "TICKET-20260402-015649-1ROY",
+  "channel": "web_form",
+  "customer_id": "shawn-test",
+  "escalation_decision": true,
+  "escalation_reason": "low_confidence",
+  "routing_team": "technical",
+  "response_type": "escalation_acknowledgment",
+  "outcome": "escalated",
+  "stages": {
+    "analyze_message": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "create_ticket": {
+      "status": "success",
+      "duration_ms": 1
+    },
+    "get_history": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "search_kb": {
+      "status": "success",
+      "duration_ms": 3
+    },
+    "decide_escalation": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "generate_response": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "update_memory": {
+      "status": "success",
+      "duration_ms": 1
+    },
+    "log_interaction": {
+      "status": "success",
+      "duration_ms": 35
+    }
+  },
+  "total_duration_ms": 60,
+  "memory_updated": true,
+  "log_id": "LOG-20260402-015649-cho",
+  "pipeline_version": "incubation-1.0",
+  "errors": [],
+  "timestamp": "2026-04-02T01:56:49.271882+00:00"
+}

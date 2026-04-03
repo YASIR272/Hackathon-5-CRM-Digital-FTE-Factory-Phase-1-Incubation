@@ -1,0 +1,294 @@
+{
+  "customer_id": "cust-021",
+  "created_at": "2026-03-30T22:20:56.421332+00:00",
+  "last_updated": "2026-04-02T01:54:02.059997+00:00",
+  "interaction_count": 22,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-04-01T02:25:43.379450+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260401-022543-FVBS",
+      "inbound_message": "asdf",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260401-022543-FVBS\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our General Support team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:25:44.276676+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260401-022544-VHCZ",
+      "inbound_message": "asdf",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260401-022544-VHCZ\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our General Support team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:26:15.795646+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260401-022615-XETI",
+      "inbound_message": "asdf",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260401-022615-XETI\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our General Support team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:26:20.944901+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260401-022620-B6HW",
+      "inbound_message": "asdf",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260401-022620-B6HW\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our General Support team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:26:21.810503+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260401-022621-HIJ3",
+      "inbound_message": "asdf",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260401-022621-HIJ3\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our General Support team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:32.233003+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260402-015332-6ERV",
+      "inbound_message": "asdf",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260402-015332-6ERV\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our General Support team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:35.841280+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260402-015335-FRJP",
+      "inbound_message": "asdf",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260402-015335-FRJP\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our General Support team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:36.519275+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260402-015336-GJ31",
+      "inbound_message": "asdf",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260402-015336-GJ31\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our General Support team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:54:00.173840+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260402-015400-44SR",
+      "inbound_message": "asdf",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260402-015400-44SR\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our General Support team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:54:02.059997+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260402-015402-N8DX",
+      "inbound_message": "asdf",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260402-015402-N8DX\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our General Support team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_inquiry"
+      ],
+      "entities": [],
+      "intent": "general_inquiry",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "general_inquiry"
+    ],
+    "open_issues": [],
+    "resolved_issues": [],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-03-30T22:23:40.504943+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-03-30T22:29:43.921236+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:48.131302+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:50.182872+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-03-30T22:45:59.411913+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:01.555817+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-01T01:05:30.086777+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-01T01:38:26.726358+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-01T01:40:44.211117+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:38.675379+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:43.379450+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:44.276676+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:15.795646+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:20.944901+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:21.810503+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:32.233003+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:35.841280+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:36.519275+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-02T01:54:00.173840+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      },
+      {
+        "timestamp": "2026-04-02T01:54:02.059997+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      }
+    ],
+    "overall_sentiment": 0.0,
+    "key_entities": {},
+    "summary_text": "Customer has had 22 interaction(s) via web_form. Overall sentiment is neutral (engagement: medium)."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "web_form"
+    ],
+    "tone_preference": "neutral",
+    "engagement_level": "medium",
+    "common_concerns": [
+      "general_inquiry"
+    ],
+    "communication_style": "neutral",
+    "channels_used": {
+      "web_form": 22
+    }
+  }
+}

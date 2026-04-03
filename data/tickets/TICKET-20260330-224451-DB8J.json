@@ -1,0 +1,42 @@
+{
+  "id": "TICKET-20260330-224451-DB8J",
+  "customer_id": "cust-brand-test",
+  "channel": "whatsapp",
+  "priority": "P4",
+  "category": "support/how-to",
+  "status": "open",
+  "message": {
+    "customer_id": "cust-brand-test",
+    "channel": "whatsapp",
+    "body": "How do I reset my password?"
+  },
+  "analysis": {
+    "intent": "question",
+    "sentiment": 0.0,
+    "sentiment_label": "neutral",
+    "urgency": "low",
+    "confidence": 0.62,
+    "entities": [],
+    "language": "en",
+    "channel_flags": {
+      "is_short_message": true,
+      "message_length": 27
+    },
+    "message_keywords": [
+      "reset",
+      "password"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-03-30T22:44:51.692181+00:00",
+  "updated_at": "2026-03-30T22:44:51.692181+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-03-30T22:44:51.692531+00:00",
+      "actor": "ai",
+      "details": "Auto-created from whatsapp message"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "customer_id": "cust-cross-channel-test",
+  "created_at": "2026-04-02T01:54:03.833110+00:00",
+  "last_updated": "2026-04-02T01:54:03.936427+00:00",
+  "interaction_count": 3,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-04-02T01:54:03.833131+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015403-K8AO",
+      "inbound_message": "Hi, I'm having trouble with file syncing. My files on the desktop aren't syncing to the cloud. Can you help me resolve this?",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for your question.\n\nHere's what I found that should help:\n\n1. **Check your usage**: Go to Settings > Storage to see a\n2. **Delete unnecessary files**: Remove files you no longer need\n3. **Empty the trash**: Go to the...\n4. **Check your internet connection**: CloudSync requires an active\n5. **Check the CloudSync app status**: Look for the CloudSync icon\n6. **Large number of files syncing**: If you recently added a\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260402-015403-K8AO\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "general_question",
+        "file sync"
+      ],
+      "entities": [
+        "file sync"
+      ],
+      "intent": "question",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:54:03.884544+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015403-9ZMH",
+      "inbound_message": "Hey, still having the sync problem from earlier. Any update?",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015403-9ZMH",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:54:03.936427+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260402-015403-0SNR",
+      "inbound_message": "This is my third attempt to get help with the sync issue. I've tried email and WhatsApp but the problem persists. This is really frustrating.",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260402-015403-0SNR\n\nThank you for submitting your request. I'm sorry to hear you're experiencing this. Thank you for reporting this issue.\n\nHere's what we recommend:\n\n1. **Incorrect password**: Make sure Caps Lock is off and try again.\n2. **Account locked**: After 5 consecutive failed login attempts,\n3. **Two-factor authentication...\n4. **Check your internet connection**: CloudSync requires an active\n5. **Check the CloudSync app status**: Look for the CloudSync icon\n6. **Update the app**: Download and install the latest version\n\nNext steps:\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "full_resolution",
+      "resolved": true
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "general_question",
+      "file sync",
+      "bug_report"
+    ],
+    "open_issues": [
+      {
+        "issue": "bug_report: This is my third attempt to get help with the sync issue. I've tried email and W",
+        "channel": "web_form",
+        "ticket_id": "TICKET-20260402-015403-0SNR",
+        "created_at": "2026-04-02T01:54:03.936427+00:00"
+      }
+    ],
+    "resolved_issues": [
+      {
+        "issue": "bug_report: Hey, still having the sync problem from earlier. Any update?",
+        "resolved_at": "2026-04-02T01:54:03.936427+00:00"
+      }
+    ],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-04-02T01:54:03.833131+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:54:03.884544+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:54:03.936427+00:00",
+        "sentiment_score": -1.0,
+        "channel": "web_form"
+      }
+    ],
+    "overall_sentiment": -0.83,
+    "key_entities": {
+      "file sync": 1
+    },
+    "summary_text": "Customer has had 3 interaction(s) via email, whatsapp. Overall sentiment is negative (engagement: medium). Has 1 open issue(s) requiring attention."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "email",
+      "whatsapp",
+      "web_form"
+    ],
+    "tone_preference": "professional",
+    "engagement_level": "low",
+    "common_concerns": [
+      "general_question",
+      "file sync",
+      "bug_report"
+    ],
+    "communication_style": "supportive",
+    "channels_used": {
+      "email": 1,
+      "whatsapp": 1,
+      "web_form": 1
+    }
+  }
+}

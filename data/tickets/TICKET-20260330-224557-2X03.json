@@ -1,0 +1,55 @@
+{
+  "id": "TICKET-20260330-224557-2X03",
+  "customer_id": "cust-repeat-001",
+  "channel": "email",
+  "priority": "P1",
+  "category": "support/bug",
+  "status": "open",
+  "message": {
+    "channel": "email",
+    "customer_id": "cust-repeat-001",
+    "subject": "RE: My sync issue is still not fixed",
+    "body": "Hi again,\n\nI contacted you two days ago about the file sync issue on my account (cust-repeat-001). The problem is still happening — files on my laptop aren't syncing to the cloud. I followed all the steps your team suggested but nothing has changed.\n\nThis is really frustrating. I need this resolved urgently as I'm falling behind on work.\n\nSarah Mitchell",
+    "timestamp": "2026-03-27T17:00:00Z"
+  },
+  "analysis": {
+    "intent": "bug_report",
+    "sentiment": -1.0,
+    "sentiment_label": "negative",
+    "urgency": "critical",
+    "confidence": 0.68,
+    "entities": [
+      "file sync"
+    ],
+    "language": "en",
+    "channel_flags": {
+      "has_thread": false,
+      "has_attachments": false,
+      "has_subject": true
+    },
+    "message_keywords": [
+      "contacted",
+      "two",
+      "days",
+      "ago",
+      "file",
+      "sync",
+      "issue",
+      "account",
+      "cust",
+      "repeat"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-03-30T22:45:57.470390+00:00",
+  "updated_at": "2026-03-30T22:45:57.470390+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-03-30T22:45:57.470824+00:00",
+      "actor": "ai",
+      "details": "Auto-created from email message"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "TICKET-20260402-015539-K39S",
+  "customer_id": "cust-003",
+  "channel": "web_form",
+  "priority": "P2",
+  "category": "retention/cancellation",
+  "status": "open",
+  "message": {
+    "customer_id": "cust-003",
+    "channel": "web_form",
+    "body": "I want to cancel my subscription right now"
+  },
+  "analysis": {
+    "intent": "cancellation",
+    "sentiment": 0.0,
+    "sentiment_label": "neutral",
+    "urgency": "high",
+    "confidence": 0.45,
+    "entities": [],
+    "language": "en",
+    "channel_flags": {
+      "has_subject": false,
+      "has_metadata": false
+    },
+    "message_keywords": [
+      "cancel",
+      "subscription",
+      "right",
+      "now"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-04-02T01:55:39.637101+00:00",
+  "updated_at": "2026-04-02T01:55:39.637101+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-04-02T01:55:39.638177+00:00",
+      "actor": "ai",
+      "details": "Auto-created from web_form message"
+    }
+  ]
+}

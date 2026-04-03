@@ -1,0 +1,46 @@
+{
+  "id": "TICKET-20260402-015333-WWXK",
+  "customer_id": "cust-acl07-memory",
+  "channel": "whatsapp",
+  "priority": "P3",
+  "category": "support/bug",
+  "status": "open",
+  "message": {
+    "customer_id": "cust-acl07-memory",
+    "channel": "whatsapp",
+    "body": "Hey, still having the sync problem from earlier. Any update?"
+  },
+  "analysis": {
+    "intent": "bug_report",
+    "sentiment": -1.0,
+    "sentiment_label": "negative",
+    "urgency": "medium",
+    "confidence": 0.56,
+    "entities": [],
+    "language": "en",
+    "channel_flags": {
+      "is_short_message": false,
+      "message_length": 60
+    },
+    "message_keywords": [
+      "hey",
+      "having",
+      "sync",
+      "problem",
+      "earlier",
+      "update"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-04-02T01:53:33.754136+00:00",
+  "updated_at": "2026-04-02T01:53:33.754136+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-04-02T01:53:33.754508+00:00",
+      "actor": "ai",
+      "details": "Auto-created from whatsapp message"
+    }
+  ]
+}

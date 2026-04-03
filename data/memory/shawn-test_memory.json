@@ -1,0 +1,85 @@
+{
+  "customer_id": "shawn-test",
+  "created_at": "2026-04-02T01:56:31.003930+00:00",
+  "last_updated": "2026-04-02T01:56:49.296183+00:00",
+  "interaction_count": 2,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-04-02T01:56:31.003955+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015630-SWZ7",
+      "inbound_message": "Still having the same sync problem",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260402-015630-SWZ7",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:56:49.296183+00:00",
+      "conversation_id": "",
+      "channel": "web_form",
+      "ticket_id": "TICKET-20260402-015649-1ROY",
+      "inbound_message": "This is my third time complaining about sync issue",
+      "outbound_response": "Hello Customer,\n\nYour ticket: TICKET-20260402-015649-1ROY\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our Technical team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "bug_report"
+    ],
+    "open_issues": [
+      {
+        "issue": "bug_report: Still having the same sync problem",
+        "channel": "whatsapp",
+        "ticket_id": "TICKET-20260402-015630-SWZ7",
+        "created_at": "2026-04-02T01:56:31.003955+00:00"
+      }
+    ],
+    "resolved_issues": [],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-04-02T01:56:31.003955+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:56:49.296183+00:00",
+        "sentiment_score": 0.0,
+        "channel": "web_form"
+      }
+    ],
+    "overall_sentiment": -0.33,
+    "key_entities": {},
+    "summary_text": "Customer has had 2 interaction(s) via whatsapp. Overall sentiment is neutral (engagement: low). Has 1 open issue(s) requiring attention."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "whatsapp",
+      "web_form"
+    ],
+    "tone_preference": "casual",
+    "engagement_level": "medium",
+    "common_concerns": [
+      "bug_report"
+    ],
+    "communication_style": "neutral",
+    "channels_used": {
+      "whatsapp": 1,
+      "web_form": 1
+    }
+  }
+}

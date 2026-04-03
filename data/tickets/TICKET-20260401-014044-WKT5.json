@@ -1,0 +1,42 @@
+{
+  "id": "TICKET-20260401-014044-WKT5",
+  "customer_id": "cust-conf-001",
+  "channel": "email",
+  "priority": "P4",
+  "category": "support/general",
+  "status": "open",
+  "message": {
+    "channel": "email",
+    "customer_id": "cust-conf-001",
+    "body": "asdf"
+  },
+  "analysis": {
+    "intent": "general_inquiry",
+    "sentiment": 0.0,
+    "sentiment_label": "neutral",
+    "urgency": "low",
+    "confidence": 0.3,
+    "entities": [],
+    "language": "en",
+    "channel_flags": {
+      "has_thread": false,
+      "has_attachments": false,
+      "has_subject": false
+    },
+    "message_keywords": [
+      "asdf"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-04-01T01:40:44.565641+00:00",
+  "updated_at": "2026-04-01T01:40:44.565641+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-04-01T01:40:44.566124+00:00",
+      "actor": "ai",
+      "details": "Auto-created from email message"
+    }
+  ]
+}

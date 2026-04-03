@@ -1,0 +1,328 @@
+{
+  "customer_id": "cust-006",
+  "created_at": "2026-03-30T20:38:43.687532+00:00",
+  "last_updated": "2026-04-02T01:54:01.106245+00:00",
+  "interaction_count": 22,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-04-01T02:25:39.451463+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022539-4H4K",
+      "inbound_message": "To whom it may concern,\n\nI have decided to cancel my CloudSync subscription effective immediately. The service has not met my expectations and I no longer wish to continue paying for it. Please process my cancellation and confirm when it's done.\n\nRegards,\nAlex Nguyen",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Retention team will be in touch with you shortly.\n\nReference: TICKET-20260401-022539-4H4K\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "cancellation",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "cancellation",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:25:41.170482+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022541-Z2UG",
+      "inbound_message": "To whom it may concern,\n\nI have decided to cancel my CloudSync subscription effective immediately. The service has not met my expectations and I no longer wish to continue paying for it. Please process my cancellation and confirm when it's done.\n\nRegards,\nAlex Nguyen",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Retention team will be in touch with you shortly.\n\nReference: TICKET-20260401-022541-Z2UG\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "cancellation",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "cancellation",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:26:13.620225+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022613-4MIL",
+      "inbound_message": "To whom it may concern,\n\nI have decided to cancel my CloudSync subscription effective immediately. The service has not met my expectations and I no longer wish to continue paying for it. Please process my cancellation and confirm when it's done.\n\nRegards,\nAlex Nguyen",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Retention team will be in touch with you shortly.\n\nReference: TICKET-20260401-022613-4MIL\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "cancellation",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "cancellation",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:26:16.235631+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022616-SXOR",
+      "inbound_message": "To whom it may concern,\n\nI have decided to cancel my CloudSync subscription effective immediately. The service has not met my expectations and I no longer wish to continue paying for it. Please process my cancellation and confirm when it's done.\n\nRegards,\nAlex Nguyen",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Retention team will be in touch with you shortly.\n\nReference: TICKET-20260401-022616-SXOR\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "cancellation",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "cancellation",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:26:18.552724+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022618-U894",
+      "inbound_message": "To whom it may concern,\n\nI have decided to cancel my CloudSync subscription effective immediately. The service has not met my expectations and I no longer wish to continue paying for it. Please process my cancellation and confirm when it's done.\n\nRegards,\nAlex Nguyen",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Retention team will be in touch with you shortly.\n\nReference: TICKET-20260401-022618-U894\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "cancellation",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "cancellation",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:23.086456+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015323-32HX",
+      "inbound_message": "To whom it may concern,\n\nI have decided to cancel my CloudSync subscription effective immediately. The service has not met my expectations and I no longer wish to continue paying for it. Please process my cancellation and confirm when it's done.\n\nRegards,\nAlex Nguyen",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Retention team will be in touch with you shortly.\n\nReference: TICKET-20260402-015323-32HX\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "cancellation",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "cancellation",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:32.669015+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015332-J358",
+      "inbound_message": "To whom it may concern,\n\nI have decided to cancel my CloudSync subscription effective immediately. The service has not met my expectations and I no longer wish to continue paying for it. Please process my cancellation and confirm when it's done.\n\nRegards,\nAlex Nguyen",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Retention team will be in touch with you shortly.\n\nReference: TICKET-20260402-015332-J358\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "cancellation",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "cancellation",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:34.164223+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015334-5WSP",
+      "inbound_message": "To whom it may concern,\n\nI have decided to cancel my CloudSync subscription effective immediately. The service has not met my expectations and I no longer wish to continue paying for it. Please process my cancellation and confirm when it's done.\n\nRegards,\nAlex Nguyen",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Retention team will be in touch with you shortly.\n\nReference: TICKET-20260402-015334-5WSP\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "cancellation",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "cancellation",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:53:57.810314+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015357-FH39",
+      "inbound_message": "To whom it may concern,\n\nI have decided to cancel my CloudSync subscription effective immediately. The service has not met my expectations and I no longer wish to continue paying for it. Please process my cancellation and confirm when it's done.\n\nRegards,\nAlex Nguyen",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Retention team will be in touch with you shortly.\n\nReference: TICKET-20260402-015357-FH39\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "cancellation",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "cancellation",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-02T01:54:01.106245+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015401-CDG5",
+      "inbound_message": "To whom it may concern,\n\nI have decided to cancel my CloudSync subscription effective immediately. The service has not met my expectations and I no longer wish to continue paying for it. Please process my cancellation and confirm when it's done.\n\nRegards,\nAlex Nguyen",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Retention team will be in touch with you shortly.\n\nReference: TICKET-20260402-015401-CDG5\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "cancellation",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync"
+      ],
+      "intent": "cancellation",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "cancellation",
+      "cloudsync"
+    ],
+    "open_issues": [],
+    "resolved_issues": [],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-03-30T20:49:09.364985+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:29:43.070595+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:46.227789+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:48.767352+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:45:57.361850+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:00.074026+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T00:59:16.525974+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T01:38:25.941309+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T01:40:43.027676+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:36.377805+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:39.451463+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:41.170482+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:13.620225+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:16.235631+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:18.552724+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:23.086456+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:32.669015+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:34.164223+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:57.810314+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:54:01.106245+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      }
+    ],
+    "overall_sentiment": 0.0,
+    "key_entities": {
+      "cloudsync": 22
+    },
+    "summary_text": "Customer has had 22 interaction(s) via email. Overall sentiment is neutral (engagement: medium)."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "email"
+    ],
+    "tone_preference": "professional",
+    "engagement_level": "medium",
+    "common_concerns": [
+      "cancellation",
+      "cloudsync"
+    ],
+    "communication_style": "neutral",
+    "channels_used": {
+      "email": 22
+    }
+  }
+}

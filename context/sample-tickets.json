@@ -1,0 +1,119 @@
+[
+  {
+    "id": "TICKET-20260325-091530-B3K7",
+    "customer_id": "cust-repeat-001",
+    "channel": "email",
+    "priority": "P3",
+    "category": "question",
+    "status": "resolved",
+    "message": {
+      "customer_id": "cust-repeat-001",
+      "channel": "email",
+      "body": "Hi, I'm having trouble syncing my files between my laptop and phone. Files I save on my desktop don't appear on the mobile app.",
+      "subject": "File sync not working",
+      "timestamp": "2026-03-25T09:15:30Z",
+      "thread_id": null,
+      "has_attachments": false,
+      "metadata": {}
+    },
+    "analysis": {
+      "intent": "bug_report",
+      "sentiment": -0.5,
+      "sentiment_label": "negative",
+      "urgency": "medium",
+      "confidence": 0.82,
+      "entities": ["sync", "mobile app", "desktop"],
+      "language": "en",
+      "channel_flags": {}
+    },
+    "escalation": null,
+    "response": "Dear Sarah,\n\nThank you for reaching out to CloudSync Support. I understand you're experiencing issues with file synchronization between your laptop and mobile device.\n\nTo resolve this, please try the following steps:\n\n1. Ensure both devices are connected to the internet\n2. Check that the CloudSync app is running on both devices\n3. Verify you're signed into the same account on both\n4. Restart the CloudSync app on your phone\n5. Check your selective sync settings to make sure the folder is included\n\nIf the issue persists after trying these steps, please reply and we'll investigate further.\n\nReference: TICKET-20260325-091530-B3K7\n\nBest regards,\nCloudSync Support",
+    "created_at": "2026-03-25T09:15:30Z",
+    "updated_at": "2026-03-25T09:16:02Z",
+    "audit_trail": [
+      {"action": "created", "timestamp": "2026-03-25T09:15:30Z", "actor": "system"},
+      {"action": "response_generated", "timestamp": "2026-03-25T09:15:45Z", "actor": "ai"},
+      {"action": "status_changed", "timestamp": "2026-03-25T09:16:02Z", "actor": "ai", "details": "open -> resolved"}
+    ]
+  },
+  {
+    "id": "TICKET-20260326-143200-M9P2",
+    "customer_id": "cust-repeat-001",
+    "channel": "email",
+    "priority": "P3",
+    "category": "question",
+    "status": "open",
+    "message": {
+      "customer_id": "cust-repeat-001",
+      "channel": "email",
+      "body": "I tried the steps you suggested but my files are still not syncing. The app shows a green checkmark but the files on my phone are from yesterday. Can someone help?",
+      "subject": "Re: File sync not working",
+      "timestamp": "2026-03-26T14:32:00Z",
+      "thread_id": "thread-sync-001",
+      "has_attachments": false,
+      "metadata": {}
+    },
+    "analysis": {
+      "intent": "bug_report",
+      "sentiment": -1.0,
+      "sentiment_label": "negative",
+      "urgency": "medium",
+      "confidence": 0.75,
+      "entities": ["sync", "mobile app", "files"],
+      "language": "en",
+      "channel_flags": {}
+    },
+    "escalation": null,
+    "response": null,
+    "created_at": "2026-03-26T14:32:00Z",
+    "updated_at": "2026-03-26T14:32:00Z",
+    "audit_trail": [
+      {"action": "created", "timestamp": "2026-03-26T14:32:00Z", "actor": "system"}
+    ]
+  },
+  {
+    "id": "TICKET-20260324-110045-X5A1",
+    "customer_id": "cust-repeat-002",
+    "channel": "whatsapp",
+    "priority": "P2",
+    "category": "billing_inquiry",
+    "status": "escalated",
+    "message": {
+      "customer_id": "cust-repeat-002",
+      "channel": "whatsapp",
+      "body": "I was charged $75 on my card but my plan is only $25/month. What is going on?",
+      "subject": null,
+      "timestamp": "2026-03-24T11:00:45Z",
+      "thread_id": null,
+      "has_attachments": false,
+      "metadata": {}
+    },
+    "analysis": {
+      "intent": "billing_inquiry",
+      "sentiment": -1.5,
+      "sentiment_label": "very_negative",
+      "urgency": "high",
+      "confidence": 0.88,
+      "entities": ["billing", "$75", "$25", "charged"],
+      "language": "en",
+      "channel_flags": {}
+    },
+    "escalation": {
+      "should_escalate": true,
+      "reason": "billing_dispute_with_amount",
+      "risk_level": "high",
+      "routing_team": "billing",
+      "mandatory_rule_triggered": "rule_7_billing_dispute",
+      "confidence_below_threshold": false,
+      "customer_health_flags": ["vip_customer"]
+    },
+    "response": "Hi James! I've noted your concern about the charge and created a ticket. A billing specialist will look into this and reach out to you shortly. #TICKET-20260324-110045-X5A1",
+    "created_at": "2026-03-24T11:00:45Z",
+    "updated_at": "2026-03-24T11:01:15Z",
+    "audit_trail": [
+      {"action": "created", "timestamp": "2026-03-24T11:00:45Z", "actor": "system"},
+      {"action": "escalated", "timestamp": "2026-03-24T11:01:00Z", "actor": "ai", "details": "billing_dispute_with_amount -> billing team"},
+      {"action": "response_generated", "timestamp": "2026-03-24T11:01:15Z", "actor": "ai"}
+    ]
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "id": "TICKET-20260401-022539-4H4K",
+  "customer_id": "cust-006",
+  "channel": "email",
+  "priority": "P2",
+  "category": "retention/cancellation",
+  "status": "open",
+  "message": {
+    "channel": "email",
+    "customer_id": "cust-006",
+    "subject": "I want to cancel my subscription",
+    "body": "To whom it may concern,\n\nI have decided to cancel my CloudSync subscription effective immediately. The service has not met my expectations and I no longer wish to continue paying for it. Please process my cancellation and confirm when it's done.\n\nRegards,\nAlex Nguyen",
+    "timestamp": "2026-03-27T15:30:00Z"
+  },
+  "analysis": {
+    "intent": "cancellation",
+    "sentiment": 0.0,
+    "sentiment_label": "neutral",
+    "urgency": "high",
+    "confidence": 0.68,
+    "entities": [
+      "cloudsync"
+    ],
+    "language": "en",
+    "channel_flags": {
+      "has_thread": false,
+      "has_attachments": false,
+      "has_subject": true
+    },
+    "message_keywords": [
+      "concern",
+      "decided",
+      "cancel",
+      "cloudsync",
+      "subscription",
+      "effective",
+      "immediately",
+      "service",
+      "met",
+      "expectations"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-04-01T02:25:39.429226+00:00",
+  "updated_at": "2026-04-01T02:25:39.429226+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-04-01T02:25:39.429652+00:00",
+      "actor": "ai",
+      "details": "Auto-created from email message"
+    }
+  ]
+}

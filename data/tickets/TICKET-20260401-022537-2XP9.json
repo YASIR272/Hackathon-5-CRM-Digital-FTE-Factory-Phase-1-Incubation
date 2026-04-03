@@ -1,0 +1,53 @@
+{
+  "id": "TICKET-20260401-022537-2XP9",
+  "customer_id": "cust-012",
+  "channel": "whatsapp",
+  "priority": "P2",
+  "category": "billing/inquiry",
+  "status": "open",
+  "message": {
+    "channel": "whatsapp",
+    "customer_id": "cust-012",
+    "body": "I just saw a charge of $149.99 on my credit card from CloudSync but I never authorized this payment. I was on the $9.99 plan. This is clearly an error and I want it reversed immediately.",
+    "timestamp": "2026-03-27T11:45:00Z"
+  },
+  "analysis": {
+    "intent": "billing_inquiry",
+    "sentiment": -1.0,
+    "sentiment_label": "negative",
+    "urgency": "high",
+    "confidence": 0.72,
+    "entities": [
+      "cloudsync"
+    ],
+    "language": "en",
+    "channel_flags": {
+      "is_short_message": false,
+      "message_length": 186
+    },
+    "message_keywords": [
+      "saw",
+      "charge",
+      "credit",
+      "card",
+      "cloudsync",
+      "never",
+      "authorized",
+      "payment",
+      "plan",
+      "clearly"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-04-01T02:25:37.510585+00:00",
+  "updated_at": "2026-04-01T02:25:37.510585+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-04-01T02:25:37.510901+00:00",
+      "actor": "ai",
+      "details": "Auto-created from whatsapp message"
+    }
+  ]
+}

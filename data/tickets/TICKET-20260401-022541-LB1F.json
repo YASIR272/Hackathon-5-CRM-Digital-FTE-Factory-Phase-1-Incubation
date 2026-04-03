@@ -1,0 +1,41 @@
+{
+  "id": "TICKET-20260401-022541-LB1F",
+  "customer_id": "cust-007",
+  "channel": "email",
+  "priority": "P4",
+  "category": "support/general",
+  "status": "open",
+  "message": {
+    "channel": "email",
+    "customer_id": "cust-007",
+    "subject": "",
+    "body": "",
+    "timestamp": "2026-03-27T16:00:00Z"
+  },
+  "analysis": {
+    "intent": "empty_message",
+    "sentiment": 0.0,
+    "sentiment_label": "neutral",
+    "urgency": "low",
+    "confidence": 1.0,
+    "entities": [],
+    "language": "en",
+    "channel_flags": {
+      "has_thread": false,
+      "has_attachments": false,
+      "has_subject": false
+    }
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-04-01T02:25:41.218472+00:00",
+  "updated_at": "2026-04-01T02:25:41.218472+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-04-01T02:25:41.218869+00:00",
+      "actor": "ai",
+      "details": "Auto-created from email message"
+    }
+  ]
+}

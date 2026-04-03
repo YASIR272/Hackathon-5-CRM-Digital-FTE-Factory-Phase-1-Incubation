@@ -1,0 +1,160 @@
+{
+  "customer_id": "cust-empty-test",
+  "created_at": "2026-03-30T22:44:52.025784+00:00",
+  "last_updated": "2026-03-30T22:46:03.679749+00:00",
+  "interaction_count": 6,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-03-30T22:44:52.025808+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224452-JX6N",
+      "inbound_message": "",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out.\n\nI wasn't able to find a specific answer for your query, but I've created a ticket so our team can look into this and get back to you.\n\nReference: TICKET-20260330-224452-JX6N\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "empty_message"
+      ],
+      "entities": [],
+      "intent": "empty_message",
+      "response_type": "honest_unknown",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-03-30T22:44:52.084735+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224452-6XS5",
+      "inbound_message": "   ",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out.\n\nI wasn't able to find a specific answer for your query, but I've created a ticket so our team can look into this and get back to you.\n\nReference: TICKET-20260330-224452-6XS5\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "empty_message"
+      ],
+      "entities": [],
+      "intent": "empty_message",
+      "response_type": "honest_unknown",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-03-30T22:44:52.150668+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224452-48AC",
+      "inbound_message": "\n\n",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out.\n\nI wasn't able to find a specific answer for your query, but I've created a ticket so our team can look into this and get back to you.\n\nReference: TICKET-20260330-224452-48AC\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "empty_message"
+      ],
+      "entities": [],
+      "intent": "empty_message",
+      "response_type": "honest_unknown",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-03-30T22:46:03.552755+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224603-OUDP",
+      "inbound_message": "",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out.\n\nI wasn't able to find a specific answer for your query, but I've created a ticket so our team can look into this and get back to you.\n\nReference: TICKET-20260330-224603-OUDP\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "empty_message"
+      ],
+      "entities": [],
+      "intent": "empty_message",
+      "response_type": "honest_unknown",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-03-30T22:46:03.618289+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224603-OT0W",
+      "inbound_message": "   ",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out.\n\nI wasn't able to find a specific answer for your query, but I've created a ticket so our team can look into this and get back to you.\n\nReference: TICKET-20260330-224603-OT0W\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "empty_message"
+      ],
+      "entities": [],
+      "intent": "empty_message",
+      "response_type": "honest_unknown",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-03-30T22:46:03.679749+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224603-71Q5",
+      "inbound_message": "\n\n",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out.\n\nI wasn't able to find a specific answer for your query, but I've created a ticket so our team can look into this and get back to you.\n\nReference: TICKET-20260330-224603-71Q5\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": 0.0,
+      "topics_discussed": [
+        "empty_message"
+      ],
+      "entities": [],
+      "intent": "empty_message",
+      "response_type": "honest_unknown",
+      "resolved": false
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "empty_message"
+    ],
+    "open_issues": [],
+    "resolved_issues": [],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-03-30T22:44:52.025808+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:52.084735+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:52.150668+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:03.552755+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:03.618289+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:46:03.679749+00:00",
+        "sentiment_score": 0.0,
+        "channel": "email"
+      }
+    ],
+    "overall_sentiment": 0.0,
+    "key_entities": {},
+    "summary_text": "Customer has had 6 interaction(s) via email. Overall sentiment is neutral (engagement: medium)."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "email"
+    ],
+    "tone_preference": "professional",
+    "engagement_level": "medium",
+    "common_concerns": [
+      "empty_message"
+    ],
+    "communication_style": "neutral",
+    "channels_used": {
+      "email": 6
+    }
+  }
+}

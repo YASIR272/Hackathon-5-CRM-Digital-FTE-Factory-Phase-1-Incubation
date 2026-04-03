@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "response_text": "Dear Customer,\n\nThank you for contacting CloudSync Support. Thank you for reaching out.\n\nI wasn't able to find a specific answer for your query, but I've created a ticket so our team can look into this and get back to you.\n\nReference: TICKET-20260330-020804-WAKL\n\nBest regards,\nCloudSync Support",
+  "ticket_id": "TICKET-20260330-020804-WAKL",
+  "channel": "email",
+  "customer_id": "cust-003",
+  "escalation_decision": false,
+  "escalation_reason": "ai_can_handle",
+  "routing_team": null,
+  "response_type": "honest_unknown",
+  "outcome": "ai_resolved",
+  "stages": {
+    "analyze_message": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "create_ticket": {
+      "status": "success",
+      "duration_ms": 1
+    },
+    "get_history": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "search_kb": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "decide_escalation": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "generate_response": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "update_memory": {
+      "status": "success",
+      "duration_ms": 1
+    },
+    "log_interaction": {
+      "status": "success",
+      "duration_ms": 26
+    }
+  },
+  "total_duration_ms": 29,
+  "memory_updated": true,
+  "log_id": "LOG-20260330-020804-ix6",
+  "pipeline_version": "incubation-1.0",
+  "errors": [],
+  "timestamp": "2026-03-30T02:08:04.858697+00:00"
+}

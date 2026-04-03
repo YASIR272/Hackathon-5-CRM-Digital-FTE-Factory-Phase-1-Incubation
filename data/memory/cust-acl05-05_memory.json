@@ -1,0 +1,123 @@
+{
+  "customer_id": "cust-acl05-05",
+  "created_at": "2026-04-01T02:25:40.291351+00:00",
+  "last_updated": "2026-04-02T01:53:33.495088+00:00",
+  "interaction_count": 3,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-04-01T02:25:40.291369+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022540-A1K0",
+      "inbound_message": "Files aren't syncing between my desktop and mobile. I've restarted the app and checked my internet but the problem persists across all my devices.",
+      "outbound_response": "Hi Customer! 👋\n\nI've noted your request and created a ticket. A specialist will reach out to you soon to help.\n#TICKET-20260401-022540-A1K0",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report"
+      ],
+      "entities": [],
+      "intent": "bug_report",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-04-01T02:26:17.394765+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260401-022617-NPU6",
+      "inbound_message": "Files aren't syncing between my desktop and mobile app. I've restarted the app multiple times and double-checked my internet connection which is stable and fast. The problem persists across all my devices consistently every single day this week.",
+      "outbound_response": "Hi Customer! 👋\n\nMake sure Caps Lock is off and try again. → After 5 consecutive failed login attempts, → **Two-factor authentication... → CloudSync requires an active\n\nLet me know if you need anything else!\n#TICKET-20260401-022617-NPU6",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "mobile app"
+      ],
+      "entities": [
+        "mobile app"
+      ],
+      "intent": "bug_report",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:53:33.495088+00:00",
+      "conversation_id": "",
+      "channel": "whatsapp",
+      "ticket_id": "TICKET-20260402-015333-20VJ",
+      "inbound_message": "Files aren't syncing between my desktop and mobile app. I've restarted the app multiple times and double-checked my internet connection which is stable and fast. The problem persists across all my devices consistently every single day this week.",
+      "outbound_response": "Hi Customer! 👋\n\nMake sure Caps Lock is off and try again. → After 5 consecutive failed login attempts, → **Two-factor authentication... → CloudSync requires an active\n\nLet me know if you need anything else!\n#TICKET-20260402-015333-20VJ",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "mobile app"
+      ],
+      "entities": [
+        "mobile app"
+      ],
+      "intent": "bug_report",
+      "response_type": "full_resolution",
+      "resolved": true
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "bug_report",
+      "mobile app"
+    ],
+    "open_issues": [
+      {
+        "issue": "bug_report: Files aren't syncing between my desktop and mobile app. I've restarted the app m",
+        "channel": "whatsapp",
+        "ticket_id": "TICKET-20260402-015333-20VJ",
+        "created_at": "2026-04-02T01:53:33.495088+00:00"
+      }
+    ],
+    "resolved_issues": [
+      {
+        "issue": "bug_report: Files aren't syncing between my desktop and mobile. I've restarted the app and c",
+        "resolved_at": "2026-04-01T02:26:17.394765+00:00"
+      },
+      {
+        "issue": "bug_report: Files aren't syncing between my desktop and mobile app. I've restarted the app m",
+        "resolved_at": "2026-04-02T01:53:33.495088+00:00"
+      }
+    ],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-04-01T02:25:40.291369+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:17.394765+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:33.495088+00:00",
+        "sentiment_score": -1.0,
+        "channel": "whatsapp"
+      }
+    ],
+    "overall_sentiment": -1.0,
+    "key_entities": {
+      "mobile app": 2
+    },
+    "summary_text": "Customer has had 3 interaction(s) via whatsapp. Overall sentiment is negative (engagement: low). Has 1 open issue(s) requiring attention."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "whatsapp"
+    ],
+    "tone_preference": "casual",
+    "engagement_level": "low",
+    "common_concerns": [
+      "bug_report",
+      "mobile app"
+    ],
+    "communication_style": "supportive",
+    "channels_used": {
+      "whatsapp": 3
+    }
+  }
+}

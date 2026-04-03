@@ -1,0 +1,396 @@
+{
+  "customer_id": "cust-004",
+  "created_at": "2026-03-30T20:38:43.301664+00:00",
+  "last_updated": "2026-04-02T01:55:58.308761+00:00",
+  "interaction_count": 16,
+  "recent_interactions": [
+    {
+      "timestamp": "2026-03-30T22:45:59.926774+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260330-224559-Y4HG",
+      "inbound_message": "Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Files that I update on one device don't appear on the other for hours, and sometimes I get 'conflict detected' errors. This has been happening for about three days now.\n\nI'm running CloudSync version 4.2.1 on Windows 11 and version 4.1.8 on my iPad. My internet connection is stable.\n\nPlease advise,\nDavid Kim",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. I'm sorry to hear you're experiencing this. Thank you for reporting this issue.\n\nHere's what I found that should help:\n\n1. **Check your internet connection**: CloudSync requires an active\n2. **Check the CloudSync app status**: Look for the CloudSync icon\n3. **Update the app**: Download and install the latest version\n4. **Restart your computer**: A simple restart often resolves\n5. **Check system requirements**: Ensure your operating system\n6. File Sync: CloudSync provides automatic two-way file synchronization across\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260330-224559-Y4HG\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync",
+        "error:ors",
+        "error:ors"
+      ],
+      "intent": "bug_report",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T00:59:16.381488+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-005916-9D1X",
+      "inbound_message": "Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Files that I update on one device don't appear on the other for hours, and sometimes I get 'conflict detected' errors. This has been happening for about three days now.\n\nI'm running CloudSync version 4.2.1 on Windows 11 and version 4.1.8 on my iPad. My internet connection is stable.\n\nPlease advise,\nDavid Kim",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. I'm sorry to hear you're experiencing this. Thank you for reporting this issue.\n\nHere's what I found that should help:\n\n1. **Check your internet connection**: CloudSync requires an active\n2. **Check the CloudSync app status**: Look for the CloudSync icon\n3. **Update the app**: Download and install the latest version\n4. **Restart your computer**: A simple restart often resolves\n5. **Check system requirements**: Ensure your operating system\n6. File Sync: CloudSync provides automatic two-way file synchronization across\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-005916-9D1X\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync",
+        "error:ors",
+        "error:ors"
+      ],
+      "intent": "bug_report",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:25:36.157955+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022536-H43H",
+      "inbound_message": "Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Files that I update on one device don't appear on the other for hours, and sometimes I get 'conflict detected' errors. This has been happening for about three days now.\n\nI'm running CloudSync version 4.2.1 on Windows 11 and version 4.1.8 on my iPad. My internet connection is stable.\n\nPlease advise,\nDavid Kim",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. I'm sorry to hear you're experiencing this. Thank you for reporting this issue.\n\nHere's what I found that should help:\n\n1. **Check your internet connection**: CloudSync requires an active\n2. **Check the CloudSync app status**: Look for the CloudSync icon\n3. **Update the app**: Download and install the latest version\n4. **Restart your computer**: A simple restart often resolves\n5. **Check system requirements**: Ensure your operating system\n6. File Sync: CloudSync provides automatic two-way file synchronization across\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022536-H43H\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync",
+        "error:ors",
+        "error:ors"
+      ],
+      "intent": "bug_report",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:25:40.972699+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022540-12FH",
+      "inbound_message": "Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Files that I update on one device don't appear on the other for hours, and sometimes I get 'conflict detected' errors. This has been happening for about three days now.\n\nI'm running CloudSync version 4.2.1 on Windows 11 and version 4.1.8 on my iPad. My internet connection is stable.\n\nPlease advise,\nDavid Kim",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. I'm sorry to hear you're experiencing this. Thank you for reporting this issue.\n\nHere's what I found that should help:\n\n1. **Check your internet connection**: CloudSync requires an active\n2. **Check the CloudSync app status**: Look for the CloudSync icon\n3. **Update the app**: Download and install the latest version\n4. **Restart your computer**: A simple restart often resolves\n5. **Check system requirements**: Ensure your operating system\n6. File Sync: CloudSync provides automatic two-way file synchronization across\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022540-12FH\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync",
+        "error:ors",
+        "error:ors"
+      ],
+      "intent": "bug_report",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:26:13.478505+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022613-QOUA",
+      "inbound_message": "Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Files that I update on one device don't appear on the other for hours, and sometimes I get 'conflict detected' errors. This has been happening for about three days now.\n\nI'm running CloudSync version 4.2.1 on Windows 11 and version 4.1.8 on my iPad. My internet connection is stable.\n\nPlease advise,\nDavid Kim",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. I'm sorry to hear you're experiencing this. Thank you for reporting this issue.\n\nHere's what I found that should help:\n\n1. **Check your internet connection**: CloudSync requires an active\n2. **Check the CloudSync app status**: Look for the CloudSync icon\n3. **Update the app**: Download and install the latest version\n4. **Restart your computer**: A simple restart often resolves\n5. **Check system requirements**: Ensure your operating system\n6. File Sync: CloudSync provides automatic two-way file synchronization across\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022613-QOUA\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync",
+        "error:ors",
+        "error:ors"
+      ],
+      "intent": "bug_report",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-01T02:26:18.393587+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260401-022618-MGRG",
+      "inbound_message": "Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Files that I update on one device don't appear on the other for hours, and sometimes I get 'conflict detected' errors. This has been happening for about three days now.\n\nI'm running CloudSync version 4.2.1 on Windows 11 and version 4.1.8 on my iPad. My internet connection is stable.\n\nPlease advise,\nDavid Kim",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. I'm sorry to hear you're experiencing this. Thank you for reporting this issue.\n\nHere's what I found that should help:\n\n1. **Check your internet connection**: CloudSync requires an active\n2. **Check the CloudSync app status**: Look for the CloudSync icon\n3. **Update the app**: Download and install the latest version\n4. **Restart your computer**: A simple restart often resolves\n5. **Check system requirements**: Ensure your operating system\n6. File Sync: CloudSync provides automatic two-way file synchronization across\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260401-022618-MGRG\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync",
+        "error:ors",
+        "error:ors"
+      ],
+      "intent": "bug_report",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:53:22.987012+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015322-VOUZ",
+      "inbound_message": "Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Files that I update on one device don't appear on the other for hours, and sometimes I get 'conflict detected' errors. This has been happening for about three days now.\n\nI'm running CloudSync version 4.2.1 on Windows 11 and version 4.1.8 on my iPad. My internet connection is stable.\n\nPlease advise,\nDavid Kim",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. I'm sorry to hear you're experiencing this. Thank you for reporting this issue.\n\nHere's what I found that should help:\n\n1. **Check your internet connection**: CloudSync requires an active\n2. **Check the CloudSync app status**: Look for the CloudSync icon\n3. **Update the app**: Download and install the latest version\n4. **Restart your computer**: A simple restart often resolves\n5. **Check system requirements**: Ensure your operating system\n6. File Sync: CloudSync provides automatic two-way file synchronization across\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260402-015322-VOUZ\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync",
+        "error:ors",
+        "error:ors"
+      ],
+      "intent": "bug_report",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:53:34.060401+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015334-A6BI",
+      "inbound_message": "Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Files that I update on one device don't appear on the other for hours, and sometimes I get 'conflict detected' errors. This has been happening for about three days now.\n\nI'm running CloudSync version 4.2.1 on Windows 11 and version 4.1.8 on my iPad. My internet connection is stable.\n\nPlease advise,\nDavid Kim",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. I'm sorry to hear you're experiencing this. Thank you for reporting this issue.\n\nHere's what I found that should help:\n\n1. **Check your internet connection**: CloudSync requires an active\n2. **Check the CloudSync app status**: Look for the CloudSync icon\n3. **Update the app**: Download and install the latest version\n4. **Restart your computer**: A simple restart often resolves\n5. **Check system requirements**: Ensure your operating system\n6. File Sync: CloudSync provides automatic two-way file synchronization across\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260402-015334-A6BI\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync",
+        "error:ors",
+        "error:ors"
+      ],
+      "intent": "bug_report",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:53:57.639296+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015357-LP9Y",
+      "inbound_message": "Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Files that I update on one device don't appear on the other for hours, and sometimes I get 'conflict detected' errors. This has been happening for about three days now.\n\nI'm running CloudSync version 4.2.1 on Windows 11 and version 4.1.8 on my iPad. My internet connection is stable.\n\nPlease advise,\nDavid Kim",
+      "outbound_response": "Dear Customer,\n\nThank you for contacting CloudSync Support. I'm sorry to hear you're experiencing this. Thank you for reporting this issue.\n\nHere's what I found that should help:\n\n1. **Check your internet connection**: CloudSync requires an active\n2. **Check the CloudSync app status**: Look for the CloudSync icon\n3. **Update the app**: Download and install the latest version\n4. **Restart your computer**: A simple restart often resolves\n5. **Check system requirements**: Ensure your operating system\n6. File Sync: CloudSync provides automatic two-way file synchronization across\n\nIf you continue to experience any issues, please don't hesitate to reach out and we'll investigate further.\n\nReference: TICKET-20260402-015357-LP9Y\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "bug_report",
+        "cloudsync"
+      ],
+      "entities": [
+        "cloudsync",
+        "error:ors",
+        "error:ors"
+      ],
+      "intent": "bug_report",
+      "response_type": "full_resolution",
+      "resolved": true
+    },
+    {
+      "timestamp": "2026-04-02T01:55:58.308761+00:00",
+      "conversation_id": "",
+      "channel": "email",
+      "ticket_id": "TICKET-20260402-015558-LLDR",
+      "inbound_message": "This is ridiculous, I'm going to contact my lawyer about this",
+      "outbound_response": "Dear Customer,\n\nThank you for reaching out to CloudSync Support. I've reviewed your inquiry and want to make sure you receive the best possible assistance.\n\nI've created a support ticket and a specialist from our Customer Success team will be in touch with you shortly.\n\nReference: TICKET-20260402-015558-LLDR\n\nBest regards,\nCloudSync Support",
+      "sentiment_score": -1.0,
+      "topics_discussed": [
+        "complaint"
+      ],
+      "entities": [],
+      "intent": "complaint",
+      "response_type": "escalation_acknowledgment",
+      "resolved": false
+    }
+  ],
+  "long_term_summary": {
+    "main_topics": [
+      "bug_report",
+      "cloudsync",
+      "complaint"
+    ],
+    "open_issues": [
+      {
+        "issue": "bug_report: Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Fil",
+        "channel": "email",
+        "ticket_id": "TICKET-20260402-015357-LP9Y",
+        "created_at": "2026-04-02T01:53:57.639296+00:00"
+      },
+      {
+        "issue": "complaint: This is ridiculous, I'm going to contact my lawyer about this",
+        "channel": "email",
+        "ticket_id": "TICKET-20260402-015558-LLDR",
+        "created_at": "2026-04-02T01:55:58.308761+00:00"
+      }
+    ],
+    "resolved_issues": [
+      {
+        "issue": "bug_report: Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Fil",
+        "resolved_at": "2026-03-30T20:48:12.136093+00:00"
+      },
+      {
+        "issue": "bug_report: Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Fil",
+        "resolved_at": "2026-03-30T20:49:09.104163+00:00"
+      },
+      {
+        "issue": "bug_report: Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Fil",
+        "resolved_at": "2026-03-30T22:44:46.111343+00:00"
+      },
+      {
+        "issue": "bug_report: Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Fil",
+        "resolved_at": "2026-03-30T22:44:48.647030+00:00"
+      },
+      {
+        "issue": "bug_report: Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Fil",
+        "resolved_at": "2026-03-30T22:45:57.229112+00:00"
+      },
+      {
+        "issue": "bug_report: Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Fil",
+        "resolved_at": "2026-03-30T22:45:59.926774+00:00"
+      },
+      {
+        "issue": "bug_report: Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Fil",
+        "resolved_at": "2026-04-01T00:59:16.381488+00:00"
+      },
+      {
+        "issue": "bug_report: Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Fil",
+        "resolved_at": "2026-04-01T02:25:36.157955+00:00"
+      },
+      {
+        "issue": "bug_report: Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Fil",
+        "resolved_at": "2026-04-01T02:25:40.972699+00:00"
+      },
+      {
+        "issue": "bug_report: Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Fil",
+        "resolved_at": "2026-04-01T02:26:13.478505+00:00"
+      },
+      {
+        "issue": "bug_report: Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Fil",
+        "resolved_at": "2026-04-01T02:26:18.393587+00:00"
+      },
+      {
+        "issue": "bug_report: Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Fil",
+        "resolved_at": "2026-04-02T01:53:22.987012+00:00"
+      },
+      {
+        "issue": "bug_report: Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Fil",
+        "resolved_at": "2026-04-02T01:53:34.060401+00:00"
+      },
+      {
+        "issue": "bug_report: Hello,\n\nI'm experiencing persistent sync errors across my laptop and tablet. Fil",
+        "resolved_at": "2026-04-02T01:53:57.639296+00:00"
+      }
+    ],
+    "sentiment_trend": [
+      {
+        "timestamp": "2026-03-30T20:38:43.301729+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T20:48:12.136093+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T20:49:09.104163+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:46.111343+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:44:48.647030+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:45:57.229112+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-03-30T22:45:59.926774+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T00:59:16.381488+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:36.157955+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:25:40.972699+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:13.478505+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-01T02:26:18.393587+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:22.987012+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:34.060401+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:53:57.639296+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      },
+      {
+        "timestamp": "2026-04-02T01:55:58.308761+00:00",
+        "sentiment_score": -1.0,
+        "channel": "email"
+      }
+    ],
+    "overall_sentiment": -1.0,
+    "key_entities": {
+      "cloudsync": 15,
+      "error:ors": 30
+    },
+    "summary_text": "Customer has had 16 interaction(s) via email. Overall sentiment is negative (engagement: low). Has 2 open issue(s) requiring attention."
+  },
+  "customer_profile": {
+    "preferred_channels": [
+      "email"
+    ],
+    "tone_preference": "professional",
+    "engagement_level": "low",
+    "common_concerns": [
+      "bug_report",
+      "cloudsync",
+      "complaint"
+    ],
+    "communication_style": "supportive",
+    "channels_used": {
+      "email": 16
+    }
+  }
+}

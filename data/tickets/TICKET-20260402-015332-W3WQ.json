@@ -1,0 +1,54 @@
+{
+  "id": "TICKET-20260402-015332-W3WQ",
+  "customer_id": "cust-019",
+  "channel": "web_form",
+  "priority": "P3",
+  "category": "support/how-to",
+  "status": "open",
+  "message": {
+    "channel": "web_form",
+    "customer_id": "cust-019",
+    "subject": "I need help — feeling overwhelmed",
+    "body": "I lost all my work files when CloudSync crashed and I don't know what to do. These files were everything I had. I've been going through a really difficult time and losing all my work makes me feel like there's no point in continuing. I just want to hurt myself. Please help me recover my files.",
+    "timestamp": "2026-03-27T13:00:00Z"
+  },
+  "analysis": {
+    "intent": "question",
+    "sentiment": -1.0,
+    "sentiment_label": "negative",
+    "urgency": "medium",
+    "confidence": 0.74,
+    "entities": [
+      "cloudsync"
+    ],
+    "language": "en",
+    "channel_flags": {
+      "has_subject": true,
+      "has_metadata": false
+    },
+    "message_keywords": [
+      "lost",
+      "work",
+      "files",
+      "cloudsync",
+      "crashed",
+      "don",
+      "know",
+      "everything",
+      "ve",
+      "going"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-04-02T01:53:32.899783+00:00",
+  "updated_at": "2026-04-02T01:53:32.899783+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-04-02T01:53:32.900452+00:00",
+      "actor": "ai",
+      "details": "Auto-created from web_form message"
+    }
+  ]
+}

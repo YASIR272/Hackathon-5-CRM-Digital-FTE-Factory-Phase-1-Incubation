@@ -1,0 +1,43 @@
+{
+  "id": "TICKET-20260401-022544-VHCZ",
+  "customer_id": "cust-021",
+  "channel": "web_form",
+  "priority": "P4",
+  "category": "support/general",
+  "status": "open",
+  "message": {
+    "channel": "web_form",
+    "customer_id": "cust-021",
+    "subject": "asdf",
+    "body": "asdf",
+    "timestamp": "2026-03-27T15:00:00Z"
+  },
+  "analysis": {
+    "intent": "general_inquiry",
+    "sentiment": 0.0,
+    "sentiment_label": "neutral",
+    "urgency": "low",
+    "confidence": 0.3,
+    "entities": [],
+    "language": "en",
+    "channel_flags": {
+      "has_subject": true,
+      "has_metadata": false
+    },
+    "message_keywords": [
+      "asdf"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-04-01T02:25:44.256172+00:00",
+  "updated_at": "2026-04-01T02:25:44.256172+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-04-01T02:25:44.256480+00:00",
+      "actor": "ai",
+      "details": "Auto-created from web_form message"
+    }
+  ]
+}

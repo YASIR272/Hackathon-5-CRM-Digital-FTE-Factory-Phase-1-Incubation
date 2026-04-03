@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "response_text": "Hello Customer,\n\nYour ticket: TICKET-20260402-015539-K39S\n\nThank you for contacting us. Your request has been received and requires specialized attention.\n\nA member of our Retention team will follow up with you directly.\n\nThank you,\nCustomer Success Team",
+  "ticket_id": "TICKET-20260402-015539-K39S",
+  "channel": "web_form",
+  "customer_id": "cust-003",
+  "escalation_decision": true,
+  "escalation_reason": "Customer requested cancellation",
+  "routing_team": "retention",
+  "response_type": "escalation_acknowledgment",
+  "outcome": "escalated",
+  "stages": {
+    "analyze_message": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "create_ticket": {
+      "status": "success",
+      "duration_ms": 3
+    },
+    "get_history": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "search_kb": {
+      "status": "success",
+      "duration_ms": 6
+    },
+    "decide_escalation": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "generate_response": {
+      "status": "success",
+      "duration_ms": 0
+    },
+    "update_memory": {
+      "status": "success",
+      "duration_ms": 3
+    },
+    "log_interaction": {
+      "status": "success",
+      "duration_ms": 53
+    }
+  },
+  "total_duration_ms": 105,
+  "memory_updated": true,
+  "log_id": "LOG-20260402-015539-ctb",
+  "pipeline_version": "incubation-1.0",
+  "errors": [],
+  "timestamp": "2026-04-02T01:55:39.636100+00:00"
+}

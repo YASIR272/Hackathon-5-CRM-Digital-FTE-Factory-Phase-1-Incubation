@@ -1,0 +1,12 @@
+{
+  "date": "2026-04-02",
+  "total_interactions": 131,
+  "outcomes": {
+    "ai_resolved": 60,
+    "escalated": 71,
+    "partial": 0,
+    "failed": 0
+  },
+  "total_duration_ms": 14666,
+  "avg_duration_ms": 112
+}

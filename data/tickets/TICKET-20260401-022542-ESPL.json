@@ -1,0 +1,51 @@
+{
+  "id": "TICKET-20260401-022542-ESPL",
+  "customer_id": "cust-011",
+  "channel": "whatsapp",
+  "priority": "P1",
+  "category": "support/general",
+  "status": "open",
+  "message": {
+    "channel": "whatsapp",
+    "customer_id": "cust-011",
+    "body": "I've had enough of this. Your service has caused me to lose important client documents and I'm going to contact my lawyer about this. This is a serious data breach and you will be hearing from my attorney.",
+    "timestamp": "2026-03-27T11:00:00Z"
+  },
+  "analysis": {
+    "intent": "general_inquiry",
+    "sentiment": 0.0,
+    "sentiment_label": "neutral",
+    "urgency": "critical",
+    "confidence": 0.3,
+    "entities": [],
+    "language": "en",
+    "channel_flags": {
+      "is_short_message": false,
+      "message_length": 205
+    },
+    "message_keywords": [
+      "ve",
+      "enough",
+      "service",
+      "caused",
+      "lose",
+      "important",
+      "client",
+      "documents",
+      "going",
+      "contact"
+    ]
+  },
+  "escalation": null,
+  "response": null,
+  "created_at": "2026-04-01T02:25:42.193131+00:00",
+  "updated_at": "2026-04-01T02:25:42.193131+00:00",
+  "audit_trail": [
+    {
+      "action": "ticket_created",
+      "timestamp": "2026-04-01T02:25:42.193550+00:00",
+      "actor": "ai",
+      "details": "Auto-created from whatsapp message"
+    }
+  ]
+}
